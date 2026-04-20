@@ -1,0 +1,2158 @@
+Year,State,District/Division,Category,Indicator,Grade/Age Group,Value (%)
+2018,All India,State Level,Arithmetic,Can Do At Least Subtraction,Std III,28.1
+2022,All India,State Level,Arithmetic,Can Do At Least Subtraction,Std III,25.9
+2024,All India,State Level,Arithmetic,Can Do At Least Subtraction,Std III,33.7
+2018,All India,State Level,Arithmetic,Can Do Division,Std V,27.8
+2022,All India,State Level,Arithmetic,Can Do Division,Std V,25.6
+2024,All India,State Level,Arithmetic,Can Do Division,Std V,30.7
+2018,All India,State Level,Arithmetic,Can Do Division,Std VIII,43.9
+2022,All India,State Level,Arithmetic,Can Do Division,Std VIII,44.6
+2024,All India,State Level,Arithmetic,Can Do Division,Std VIII,45.7
+2018,All India,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),65.6
+2022,All India,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),72.9
+2024,All India,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),66.8
+2018,All India,State Level,Enrollment,Not Enrolled in School,Age 15-16,13.1
+2022,All India,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.5
+2024,All India,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.9
+2018,All India,State Level,Reading,Can Read Std II Level Text,Std III,27.2
+2022,All India,State Level,Reading,Can Read Std II Level Text,Std III,20.5
+2024,All India,State Level,Reading,Can Read Std II Level Text,Std III,27.0
+2018,All India,State Level,Reading,Can Read Std II Level Text,Std V,50.4
+2022,All India,State Level,Reading,Can Read Std II Level Text,Std V,42.8
+2024,All India,State Level,Reading,Can Read Std II Level Text,Std V,48.7
+2018,All India,State Level,Reading,Can Read Std II Level Text,Std VIII,72.8
+2022,All India,State Level,Reading,Can Read Std II Level Text,Std VIII,69.5
+2024,All India,State Level,Reading,Can Read Std II Level Text,Std VIII,71.1
+2018,Andhra Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,38.4
+2022,Andhra Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,33.7
+2024,Andhra Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,44.1
+2018,Andhra Pradesh,State Level,Arithmetic,Can Do Division,Std V,39.3
+2022,Andhra Pradesh,State Level,Arithmetic,Can Do Division,Std V,29.6
+2024,Andhra Pradesh,State Level,Arithmetic,Can Do Division,Std V,36.2
+2018,Andhra Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,47.6
+2022,Andhra Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,51.7
+2024,Andhra Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,48.4
+2018,Andhra Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),63.2
+2022,Andhra Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),70.8
+2024,Andhra Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),61.8
+2018,Andhra Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,9.0
+2022,Andhra Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.1
+2024,Andhra Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,1.3
+2018,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,22.4
+2022,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,10.4
+2024,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,15.7
+2018,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,59.7
+2022,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,36.4
+2024,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,37.7
+2018,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,78.2
+2022,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,66.4
+2024,Andhra Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,56.2
+2018,Arunachal Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,33.9
+2022,Arunachal Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,35.8
+2024,Arunachal Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,39.8
+2018,Arunachal Pradesh,State Level,Arithmetic,Can Do Division,Std V,27.3
+2022,Arunachal Pradesh,State Level,Arithmetic,Can Do Division,Std V,22.9
+2024,Arunachal Pradesh,State Level,Arithmetic,Can Do Division,Std V,30.8
+2018,Arunachal Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,50.1
+2022,Arunachal Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,46.7
+2024,Arunachal Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,47.7
+2018,Arunachal Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),60.1
+2022,Arunachal Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),62.2
+2024,Arunachal Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),56.3
+2018,Arunachal Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,10.1
+2022,Arunachal Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.2
+2024,Arunachal Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,10.0
+2018,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,18.8
+2022,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,10.7
+2024,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,19.4
+2018,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,37.1
+2022,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,37.8
+2024,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,41.0
+2018,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,70.5
+2022,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,73.4
+2024,Arunachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,76.0
+2018,Assam,State Level,Arithmetic,Can Do At Least Subtraction,Std III,29.7
+2022,Assam,State Level,Arithmetic,Can Do At Least Subtraction,Std III,24.4
+2024,Assam,State Level,Arithmetic,Can Do At Least Subtraction,Std III,29.2
+2018,Assam,State Level,Arithmetic,Can Do Division,Std V,17.8
+2022,Assam,State Level,Arithmetic,Can Do Division,Std V,15.2
+2024,Assam,State Level,Arithmetic,Can Do Division,Std V,16.7
+2018,Assam,State Level,Arithmetic,Can Do Division,Std VIII,31.2
+2022,Assam,State Level,Arithmetic,Can Do Division,Std VIII,27.8
+2024,Assam,State Level,Arithmetic,Can Do Division,Std VIII,29.2
+2018,Assam,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),71.7
+2022,Assam,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),71.9
+2024,Assam,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),69.9
+2018,Assam,State Level,Enrollment,Not Enrolled in School,Age 15-16,13.7
+2022,Assam,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.0
+2024,Assam,State Level,Enrollment,Not Enrolled in School,Age 15-16,5.0
+2018,Assam,State Level,Reading,Can Read Std II Level Text,Std III,19.9
+2022,Assam,State Level,Reading,Can Read Std II Level Text,Std III,17.9
+2024,Assam,State Level,Reading,Can Read Std II Level Text,Std III,18.2
+2018,Assam,State Level,Reading,Can Read Std II Level Text,Std V,40.1
+2022,Assam,State Level,Reading,Can Read Std II Level Text,Std V,36.5
+2024,Assam,State Level,Reading,Can Read Std II Level Text,Std V,38.3
+2018,Assam,State Level,Reading,Can Read Std II Level Text,Std VIII,60.8
+2022,Assam,State Level,Reading,Can Read Std II Level Text,Std VIII,68.8
+2024,Assam,State Level,Reading,Can Read Std II Level Text,Std VIII,65.9
+2018,Bihar,State Level,Arithmetic,Can Do At Least Subtraction,Std III,28.4
+2022,Bihar,State Level,Arithmetic,Can Do At Least Subtraction,Std III,28.7
+2024,Bihar,State Level,Arithmetic,Can Do At Least Subtraction,Std III,37.4
+2018,Bihar,State Level,Arithmetic,Can Do Division,Std V,29.9
+2022,Bihar,State Level,Arithmetic,Can Do Division,Std V,35.4
+2024,Bihar,State Level,Arithmetic,Can Do Division,Std V,36.0
+2018,Bihar,State Level,Arithmetic,Can Do Division,Std VIII,56.9
+2022,Bihar,State Level,Arithmetic,Can Do Division,Std VIII,59.4
+2024,Bihar,State Level,Arithmetic,Can Do Division,Std VIII,63.6
+2018,Bihar,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),78.1
+2022,Bihar,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),82.2
+2024,Bihar,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),80.1
+2018,Bihar,State Level,Enrollment,Not Enrolled in School,Age 15-16,10.8
+2022,Bihar,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.4
+2024,Bihar,State Level,Enrollment,Not Enrolled in School,Age 15-16,8.6
+2018,Bihar,State Level,Reading,Can Read Std II Level Text,Std III,23.5
+2022,Bihar,State Level,Reading,Can Read Std II Level Text,Std III,19.8
+2024,Bihar,State Level,Reading,Can Read Std II Level Text,Std III,26.1
+2018,Bihar,State Level,Reading,Can Read Std II Level Text,Std V,41.3
+2022,Bihar,State Level,Reading,Can Read Std II Level Text,Std V,42.4
+2024,Bihar,State Level,Reading,Can Read Std II Level Text,Std V,43.6
+2018,Bihar,State Level,Reading,Can Read Std II Level Text,Std VIII,71.2
+2022,Bihar,State Level,Reading,Can Read Std II Level Text,Std VIII,71.2
+2024,Bihar,State Level,Reading,Can Read Std II Level Text,Std VIII,72.8
+2021,Chhattisgarh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,19.3
+2022,Chhattisgarh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,19.7
+2024,Chhattisgarh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,23.3
+2021,Chhattisgarh,State Level,Arithmetic,Can Do Division,Std V,26.9
+2022,Chhattisgarh,State Level,Arithmetic,Can Do Division,Std V,24.8
+2024,Chhattisgarh,State Level,Arithmetic,Can Do Division,Std V,25.7
+2021,Chhattisgarh,State Level,Arithmetic,Can Do Division,Std VIII,31.1
+2022,Chhattisgarh,State Level,Arithmetic,Can Do Division,Std VIII,40.7
+2024,Chhattisgarh,State Level,Arithmetic,Can Do Division,Std VIII,36.7
+2021,Chhattisgarh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),76.4
+2022,Chhattisgarh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),81.7
+2024,Chhattisgarh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),80.6
+2021,Chhattisgarh,State Level,Enrollment,Not Enrolled in School,Age 15-16,21.7
+2022,Chhattisgarh,State Level,Enrollment,Not Enrolled in School,Age 15-16,13.5
+2024,Chhattisgarh,State Level,Enrollment,Not Enrolled in School,Age 15-16,11.8
+2021,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std III,29.8
+2022,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std III,24.4
+2024,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std III,25.0
+2021,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std V,59.5
+2022,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std V,55.4
+2024,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std V,54.4
+2021,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std VIII,78.7
+2022,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std VIII,82.0
+2024,Chhattisgarh,State Level,Reading,Can Read Std II Level Text,Std VIII,76.0
+2018,Gujarat,State Level,Arithmetic,Can Do At Least Subtraction,Std III,25.6
+2022,Gujarat,State Level,Arithmetic,Can Do At Least Subtraction,Std III,23.2
+2024,Gujarat,State Level,Arithmetic,Can Do At Least Subtraction,Std III,19.1
+2018,Gujarat,State Level,Arithmetic,Can Do Division,Std V,20.1
+2022,Gujarat,State Level,Arithmetic,Can Do Division,Std V,14.7
+2024,Gujarat,State Level,Arithmetic,Can Do Division,Std V,14.3
+2018,Gujarat,State Level,Arithmetic,Can Do Division,Std VIII,35.6
+2022,Gujarat,State Level,Arithmetic,Can Do Division,Std VIII,31.8
+2024,Gujarat,State Level,Arithmetic,Can Do Division,Std VIII,30.5
+2018,Gujarat,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),85.6
+2022,Gujarat,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),90.9
+2024,Gujarat,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),86.5
+2018,Gujarat,State Level,Enrollment,Not Enrolled in School,Age 15-16,19.8
+2022,Gujarat,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.2
+2024,Gujarat,State Level,Enrollment,Not Enrolled in School,Age 15-16,10.0
+2018,Gujarat,State Level,Reading,Can Read Std II Level Text,Std III,33.1
+2022,Gujarat,State Level,Reading,Can Read Std II Level Text,Std III,23.9
+2024,Gujarat,State Level,Reading,Can Read Std II Level Text,Std III,25.8
+2018,Gujarat,State Level,Reading,Can Read Std II Level Text,Std V,53.7
+2022,Gujarat,State Level,Reading,Can Read Std II Level Text,Std V,34.2
+2024,Gujarat,State Level,Reading,Can Read Std II Level Text,Std V,46.3
+2018,Gujarat,State Level,Reading,Can Read Std II Level Text,Std VIII,73.2
+2022,Gujarat,State Level,Reading,Can Read Std II Level Text,Std VIII,52.4
+2024,Gujarat,State Level,Reading,Can Read Std II Level Text,Std VIII,75.9
+2018,Haryana,State Level,Arithmetic,Can Do At Least Subtraction,Std III,53.7
+2022,Haryana,State Level,Arithmetic,Can Do At Least Subtraction,Std III,41.7
+2024,Haryana,State Level,Arithmetic,Can Do At Least Subtraction,Std III,51.5
+2018,Haryana,State Level,Arithmetic,Can Do Division,Std V,50.9
+2022,Haryana,State Level,Arithmetic,Can Do Division,Std V,41.6
+2024,Haryana,State Level,Arithmetic,Can Do Division,Std V,43.2
+2018,Haryana,State Level,Arithmetic,Can Do Division,Std VIII,63.2
+2022,Haryana,State Level,Arithmetic,Can Do Division,Std VIII,62.6
+2024,Haryana,State Level,Arithmetic,Can Do Division,Std VIII,56.4
+2018,Haryana,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),42.6
+2022,Haryana,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),51.9
+2024,Haryana,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),46.0
+2018,Haryana,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.8
+2022,Haryana,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.6
+2024,Haryana,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.5
+2018,Haryana,State Level,Reading,Can Read Std II Level Text,Std III,46.2
+2022,Haryana,State Level,Reading,Can Read Std II Level Text,Std III,31.5
+2024,Haryana,State Level,Reading,Can Read Std II Level Text,Std III,44.0
+2018,Haryana,State Level,Reading,Can Read Std II Level Text,Std V,69.1
+2022,Haryana,State Level,Reading,Can Read Std II Level Text,Std V,57.6
+2024,Haryana,State Level,Reading,Can Read Std II Level Text,Std V,63.5
+2018,Haryana,State Level,Reading,Can Read Std II Level Text,Std VIII,81.2
+2022,Haryana,State Level,Reading,Can Read Std II Level Text,Std VIII,80.3
+2024,Haryana,State Level,Reading,Can Read Std II Level Text,Std VIII,82.7
+2018,Himachal Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,50.2
+2022,Himachal Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,41.5
+2024,Himachal Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,57.9
+2018,Himachal Pradesh,State Level,Arithmetic,Can Do Division,Std V,56.6
+2022,Himachal Pradesh,State Level,Arithmetic,Can Do Division,Std V,42.5
+2024,Himachal Pradesh,State Level,Arithmetic,Can Do Division,Std V,50.5
+2018,Himachal Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,61.0
+2022,Himachal Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,52.3
+2024,Himachal Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,54.4
+2018,Himachal Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),58.9
+2022,Himachal Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),66.3
+2024,Himachal Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),58.6
+2018,Himachal Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.2
+2022,Himachal Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.8
+2024,Himachal Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.0
+2018,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,47.8
+2022,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,28.5
+2024,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,50.6
+2018,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,76.9
+2022,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,61.4
+2024,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,71.3
+2018,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,89.9
+2022,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,87.9
+2024,Himachal Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,88.3
+2018,Jammu and Kashmir,State Level,Arithmetic,Can Do At Least Subtraction,Std III,36.2
+2022,Jammu and Kashmir,State Level,Arithmetic,Can Do At Least Subtraction,Std III,38.7
+2024,Jammu and Kashmir,State Level,Arithmetic,Can Do At Least Subtraction,Std III,36.4
+2018,Jammu and Kashmir,State Level,Arithmetic,Can Do Division,Std V,25.0
+2022,Jammu and Kashmir,State Level,Arithmetic,Can Do Division,Std V,22.3
+2024,Jammu and Kashmir,State Level,Arithmetic,Can Do Division,Std V,25.1
+2018,Jammu and Kashmir,State Level,Arithmetic,Can Do Division,Std VIII,32.9
+2022,Jammu and Kashmir,State Level,Arithmetic,Can Do Division,Std VIII,35.7
+2024,Jammu and Kashmir,State Level,Arithmetic,Can Do Division,Std VIII,35.8
+2018,Jammu and Kashmir,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),58.3
+2022,Jammu and Kashmir,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),55.5
+2024,Jammu and Kashmir,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),57.2
+2018,Jammu and Kashmir,State Level,Enrollment,Not Enrolled in School,Age 15-16,9.9
+2022,Jammu and Kashmir,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.8
+2024,Jammu and Kashmir,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.8
+2018,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std III,22.3
+2022,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std III,19.1
+2024,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std III,16.6
+2018,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std V,41.9
+2022,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std V,35.1
+2024,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std V,37.7
+2018,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std VIII,64.8
+2022,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std VIII,60.9
+2024,Jammu and Kashmir,State Level,Reading,Can Read Std II Level Text,Std VIII,58.5
+2018,Jharkhand,State Level,Arithmetic,Can Do At Least Subtraction,Std III,22.5
+2022,Jharkhand,State Level,Arithmetic,Can Do At Least Subtraction,Std III,22.6
+2024,Jharkhand,State Level,Arithmetic,Can Do At Least Subtraction,Std III,31.7
+2018,Jharkhand,State Level,Arithmetic,Can Do Division,Std V,19.0
+2022,Jharkhand,State Level,Arithmetic,Can Do Division,Std V,24.5
+2024,Jharkhand,State Level,Arithmetic,Can Do Division,Std V,30.4
+2018,Jharkhand,State Level,Arithmetic,Can Do Division,Std VIII,44.0
+2022,Jharkhand,State Level,Arithmetic,Can Do Division,Std VIII,45.3
+2024,Jharkhand,State Level,Arithmetic,Can Do Division,Std VIII,50.9
+2018,Jharkhand,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),78.0
+2022,Jharkhand,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),83.3
+2024,Jharkhand,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),77.4
+2018,Jharkhand,State Level,Enrollment,Not Enrolled in School,Age 15-16,13.2
+2022,Jharkhand,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.1
+2024,Jharkhand,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.6
+2018,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std III,18.8
+2022,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std III,14.2
+2024,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std III,19.6
+2018,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std V,34.4
+2022,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std V,35.6
+2024,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std V,45.3
+2018,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std VIII,66.4
+2022,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std VIII,64.9
+2024,Jharkhand,State Level,Reading,Can Read Std II Level Text,Std VIII,69.5
+2018,Karnataka,State Level,Arithmetic,Can Do At Least Subtraction,Std III,26.3
+2022,Karnataka,State Level,Arithmetic,Can Do At Least Subtraction,Std III,22.2
+2024,Karnataka,State Level,Arithmetic,Can Do At Least Subtraction,Std III,25.9
+2018,Karnataka,State Level,Arithmetic,Can Do Division,Std V,20.5
+2022,Karnataka,State Level,Arithmetic,Can Do Division,Std V,13.3
+2024,Karnataka,State Level,Arithmetic,Can Do Division,Std V,20.9
+2018,Karnataka,State Level,Arithmetic,Can Do Division,Std VIII,39.0
+2022,Karnataka,State Level,Arithmetic,Can Do Division,Std VIII,36.0
+2024,Karnataka,State Level,Arithmetic,Can Do Division,Std VIII,37.9
+2018,Karnataka,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),69.9
+2022,Karnataka,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),76.3
+2024,Karnataka,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),71.1
+2018,Karnataka,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.4
+2022,Karnataka,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.2
+2024,Karnataka,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.8
+2018,Karnataka,State Level,Reading,Can Read Std II Level Text,Std III,19.2
+2022,Karnataka,State Level,Reading,Can Read Std II Level Text,Std III,8.6
+2024,Karnataka,State Level,Reading,Can Read Std II Level Text,Std III,15.9
+2018,Karnataka,State Level,Reading,Can Read Std II Level Text,Std V,46.0
+2022,Karnataka,State Level,Reading,Can Read Std II Level Text,Std V,30.2
+2024,Karnataka,State Level,Reading,Can Read Std II Level Text,Std V,34.0
+2018,Karnataka,State Level,Reading,Can Read Std II Level Text,Std VIII,70.3
+2022,Karnataka,State Level,Reading,Can Read Std II Level Text,Std VIII,59.9
+2024,Karnataka,State Level,Reading,Can Read Std II Level Text,Std VIII,62.1
+2018,Kerala,State Level,Arithmetic,Can Do At Least Subtraction,Std III,47.7
+2022,Kerala,State Level,Arithmetic,Can Do At Least Subtraction,Std III,38.9
+2024,Kerala,State Level,Arithmetic,Can Do At Least Subtraction,Std III,32.6
+2018,Kerala,State Level,Arithmetic,Can Do Division,Std V,43.5
+2022,Kerala,State Level,Arithmetic,Can Do Division,Std V,26.8
+2024,Kerala,State Level,Arithmetic,Can Do Division,Std V,21.3
+2018,Kerala,State Level,Arithmetic,Can Do Division,Std VIII,51.8
+2022,Kerala,State Level,Arithmetic,Can Do Division,Std VIII,44.3
+2024,Kerala,State Level,Arithmetic,Can Do Division,Std VIII,38.2
+2018,Kerala,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),48.0
+2022,Kerala,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),64.5
+2024,Kerala,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),44.5
+2018,Kerala,State Level,Enrollment,Not Enrolled in School,Age 15-16,0.9
+2022,Kerala,State Level,Enrollment,Not Enrolled in School,Age 15-16,0.4
+2024,Kerala,State Level,Enrollment,Not Enrolled in School,Age 15-16,0.3
+2018,Kerala,State Level,Reading,Can Read Std II Level Text,Std III,52.3
+2022,Kerala,State Level,Reading,Can Read Std II Level Text,Std III,38.8
+2024,Kerala,State Level,Reading,Can Read Std II Level Text,Std III,45.6
+2018,Kerala,State Level,Reading,Can Read Std II Level Text,Std V,77.3
+2022,Kerala,State Level,Reading,Can Read Std II Level Text,Std V,64.7
+2024,Kerala,State Level,Reading,Can Read Std II Level Text,Std V,66.0
+2018,Kerala,State Level,Reading,Can Read Std II Level Text,Std VIII,89.6
+2022,Kerala,State Level,Reading,Can Read Std II Level Text,Std VIII,83.7
+2024,Kerala,State Level,Reading,Can Read Std II Level Text,Std VIII,84.5
+2018,Madhya Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,13.9
+2022,Madhya Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,15.1
+2024,Madhya Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,17.6
+2018,Madhya Pradesh,State Level,Arithmetic,Can Do Division,Std V,19.8
+2022,Madhya Pradesh,State Level,Arithmetic,Can Do Division,Std V,19.1
+2024,Madhya Pradesh,State Level,Arithmetic,Can Do Division,Std V,21.7
+2018,Madhya Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,36.6
+2022,Madhya Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,41.9
+2024,Madhya Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,38.0
+2018,Madhya Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),69.6
+2022,Madhya Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),70.0
+2024,Madhya Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),66.9
+2018,Madhya Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,23.4
+2022,Madhya Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,14.9
+2024,Madhya Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,14.3
+2018,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,17.6
+2022,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,12.1
+2024,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,18.8
+2018,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,41.6
+2022,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,35.6
+2024,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,43.7
+2018,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,64.4
+2022,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,64.4
+2024,Madhya Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,66.9
+2018,Maharashtra,State Level,Arithmetic,Can Do At Least Subtraction,Std III,27.2
+2022,Maharashtra,State Level,Arithmetic,Can Do At Least Subtraction,Std III,18.7
+2024,Maharashtra,State Level,Arithmetic,Can Do At Least Subtraction,Std III,31.3
+2018,Maharashtra,State Level,Arithmetic,Can Do Division,Std V,30.2
+2022,Maharashtra,State Level,Arithmetic,Can Do Division,Std V,19.6
+2024,Maharashtra,State Level,Arithmetic,Can Do Division,Std V,27.7
+2018,Maharashtra,State Level,Arithmetic,Can Do Division,Std VIII,40.5
+2022,Maharashtra,State Level,Arithmetic,Can Do Division,Std VIII,34.6
+2024,Maharashtra,State Level,Arithmetic,Can Do Division,Std VIII,36.3
+2018,Maharashtra,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),61.6
+2022,Maharashtra,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),67.4
+2024,Maharashtra,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),60.9
+2018,Maharashtra,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.3
+2022,Maharashtra,State Level,Enrollment,Not Enrolled in School,Age 15-16,1.4
+2024,Maharashtra,State Level,Enrollment,Not Enrolled in School,Age 15-16,1.9
+2018,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std III,42.0
+2022,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std III,26.6
+2024,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std III,37.0
+2018,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std V,66.4
+2022,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std V,55.5
+2024,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std V,59.6
+2018,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std VIII,80.2
+2022,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std VIII,76.2
+2024,Maharashtra,State Level,Reading,Can Read Std II Level Text,Std VIII,74.2
+2018,Meghalaya,State Level,Arithmetic,Can Do At Least Subtraction,Std III,19.2
+2022,Meghalaya,State Level,Arithmetic,Can Do At Least Subtraction,Std III,18.0
+2024,Meghalaya,State Level,Arithmetic,Can Do At Least Subtraction,Std III,22.8
+2018,Meghalaya,State Level,Arithmetic,Can Do Division,Std V,7.2
+2022,Meghalaya,State Level,Arithmetic,Can Do Division,Std V,11.8
+2024,Meghalaya,State Level,Arithmetic,Can Do Division,Std V,16.0
+2018,Meghalaya,State Level,Arithmetic,Can Do Division,Std VIII,28.1
+2022,Meghalaya,State Level,Arithmetic,Can Do Division,Std VIII,28.2
+2024,Meghalaya,State Level,Arithmetic,Can Do Division,Std VIII,19.2
+2018,Meghalaya,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),35.7
+2022,Meghalaya,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),43.7
+2024,Meghalaya,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),38.4
+2018,Meghalaya,State Level,Enrollment,Not Enrolled in School,Age 15-16,12.3
+2022,Meghalaya,State Level,Enrollment,Not Enrolled in School,Age 15-16,9.2
+2024,Meghalaya,State Level,Enrollment,Not Enrolled in School,Age 15-16,13.9
+2018,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std III,24.6
+2022,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std III,16.2
+2024,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std III,19.5
+2018,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std V,50.1
+2022,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std V,39.2
+2024,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std V,42.7
+2018,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std VIII,82.8
+2022,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std VIII,75.5
+2024,Meghalaya,State Level,Reading,Can Read Std II Level Text,Std VIII,75.4
+2018,Mizoram,State Level,Arithmetic,Can Do At Least Subtraction,Std III,58.9
+2022,Mizoram,State Level,Arithmetic,Can Do At Least Subtraction,Std III,41.8
+2024,Mizoram,State Level,Arithmetic,Can Do At Least Subtraction,Std III,57.2
+2018,Mizoram,State Level,Arithmetic,Can Do Division,Std V,40.2
+2022,Mizoram,State Level,Arithmetic,Can Do Division,Std V,20.9
+2024,Mizoram,State Level,Arithmetic,Can Do Division,Std V,44.7
+2018,Mizoram,State Level,Arithmetic,Can Do Division,Std VIII,71.0
+2022,Mizoram,State Level,Arithmetic,Can Do Division,Std VIII,44.7
+2024,Mizoram,State Level,Arithmetic,Can Do Division,Std VIII,60.9
+2018,Mizoram,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),72.4
+2022,Mizoram,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),64.7
+2024,Mizoram,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),59.3
+2018,Mizoram,State Level,Enrollment,Not Enrolled in School,Age 15-16,5.3
+2022,Mizoram,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.6
+2024,Mizoram,State Level,Enrollment,Not Enrolled in School,Age 15-16,15.4
+2018,Mizoram,State Level,Reading,Can Read Std II Level Text,Std III,25.6
+2022,Mizoram,State Level,Reading,Can Read Std II Level Text,Std III,19.8
+2024,Mizoram,State Level,Reading,Can Read Std II Level Text,Std III,29.6
+2018,Mizoram,State Level,Reading,Can Read Std II Level Text,Std V,64.3
+2022,Mizoram,State Level,Reading,Can Read Std II Level Text,Std V,51.2
+2024,Mizoram,State Level,Reading,Can Read Std II Level Text,Std V,67.5
+2018,Mizoram,State Level,Reading,Can Read Std II Level Text,Std VIII,89.4
+2022,Mizoram,State Level,Reading,Can Read Std II Level Text,Std VIII,85.6
+2024,Mizoram,State Level,Reading,Can Read Std II Level Text,Std VIII,90.7
+2018,Nagaland,State Level,Arithmetic,Can Do At Least Subtraction,Std III,36.9
+2022,Nagaland,State Level,Arithmetic,Can Do At Least Subtraction,Std III,33.8
+2024,Nagaland,State Level,Arithmetic,Can Do At Least Subtraction,Std III,37.9
+2018,Nagaland,State Level,Arithmetic,Can Do Division,Std V,25.8
+2022,Nagaland,State Level,Arithmetic,Can Do Division,Std V,15.3
+2024,Nagaland,State Level,Arithmetic,Can Do Division,Std V,20.6
+2018,Nagaland,State Level,Arithmetic,Can Do Division,Std VIII,51.3
+2022,Nagaland,State Level,Arithmetic,Can Do Division,Std VIII,50.2
+2024,Nagaland,State Level,Arithmetic,Can Do Division,Std VIII,40.2
+2018,Nagaland,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),49.3
+2022,Nagaland,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),50.8
+2024,Nagaland,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),45.6
+2018,Nagaland,State Level,Enrollment,Not Enrolled in School,Age 15-16,9.2
+2022,Nagaland,State Level,Enrollment,Not Enrolled in School,Age 15-16,9.4
+2024,Nagaland,State Level,Enrollment,Not Enrolled in School,Age 15-16,12.6
+2018,Nagaland,State Level,Reading,Can Read Std II Level Text,Std III,22.6
+2022,Nagaland,State Level,Reading,Can Read Std II Level Text,Std III,21.2
+2024,Nagaland,State Level,Reading,Can Read Std II Level Text,Std III,20.3
+2018,Nagaland,State Level,Reading,Can Read Std II Level Text,Std V,48.0
+2022,Nagaland,State Level,Reading,Can Read Std II Level Text,Std V,48.4
+2024,Nagaland,State Level,Reading,Can Read Std II Level Text,Std V,49.2
+2018,Nagaland,State Level,Reading,Can Read Std II Level Text,Std VIII,83.6
+2022,Nagaland,State Level,Reading,Can Read Std II Level Text,Std VIII,86.2
+2024,Nagaland,State Level,Reading,Can Read Std II Level Text,Std VIII,79.6
+2018,Odisha,State Level,Arithmetic,Can Do At Least Subtraction,Std III,30.7
+2022,Odisha,State Level,Arithmetic,Can Do At Least Subtraction,Std III,29.3
+2024,Odisha,State Level,Arithmetic,Can Do At Least Subtraction,Std III,37.7
+2018,Odisha,State Level,Arithmetic,Can Do Division,Std V,25.4
+2022,Odisha,State Level,Arithmetic,Can Do Division,Std V,28.2
+2024,Odisha,State Level,Arithmetic,Can Do Division,Std V,32.6
+2018,Odisha,State Level,Arithmetic,Can Do Division,Std VIII,42.3
+2022,Odisha,State Level,Arithmetic,Can Do Division,Std VIII,43.0
+2024,Odisha,State Level,Arithmetic,Can Do Division,Std VIII,48.5
+2018,Odisha,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),88.0
+2022,Odisha,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),92.1
+2024,Odisha,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),88.6
+2018,Odisha,State Level,Enrollment,Not Enrolled in School,Age 15-16,12.8
+2022,Odisha,State Level,Enrollment,Not Enrolled in School,Age 15-16,7.4
+2024,Odisha,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.5
+2018,Odisha,State Level,Reading,Can Read Std II Level Text,Std III,38.7
+2022,Odisha,State Level,Reading,Can Read Std II Level Text,Std III,29.7
+2024,Odisha,State Level,Reading,Can Read Std II Level Text,Std III,40.0
+2018,Odisha,State Level,Reading,Can Read Std II Level Text,Std V,58.7
+2022,Odisha,State Level,Reading,Can Read Std II Level Text,Std V,52.5
+2024,Odisha,State Level,Reading,Can Read Std II Level Text,Std V,59.5
+2018,Odisha,State Level,Reading,Can Read Std II Level Text,Std VIII,72.5
+2022,Odisha,State Level,Reading,Can Read Std II Level Text,Std VIII,73.4
+2024,Odisha,State Level,Reading,Can Read Std II Level Text,Std VIII,76.7
+2018,Punjab,State Level,Arithmetic,Can Do At Least Subtraction,Std III,49.7
+2022,Punjab,State Level,Arithmetic,Can Do At Least Subtraction,Std III,44.8
+2024,Punjab,State Level,Arithmetic,Can Do At Least Subtraction,Std III,53.3
+2018,Punjab,State Level,Arithmetic,Can Do Division,Std V,53.0
+2022,Punjab,State Level,Arithmetic,Can Do Division,Std V,41.1
+2024,Punjab,State Level,Arithmetic,Can Do Division,Std V,53.1
+2018,Punjab,State Level,Arithmetic,Can Do Division,Std VIII,62.4
+2022,Punjab,State Level,Arithmetic,Can Do Division,Std VIII,53.7
+2024,Punjab,State Level,Arithmetic,Can Do Division,Std VIII,63.9
+2018,Punjab,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),46.7
+2022,Punjab,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),58.8
+2024,Punjab,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),58.0
+2018,Punjab,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.2
+2022,Punjab,State Level,Enrollment,Not Enrolled in School,Age 15-16,5.2
+2024,Punjab,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.3
+2018,Punjab,State Level,Reading,Can Read Std II Level Text,Std III,39.4
+2022,Punjab,State Level,Reading,Can Read Std II Level Text,Std III,33.0
+2024,Punjab,State Level,Reading,Can Read Std II Level Text,Std III,36.5
+2018,Punjab,State Level,Reading,Can Read Std II Level Text,Std V,71.6
+2022,Punjab,State Level,Reading,Can Read Std II Level Text,Std V,66.2
+2024,Punjab,State Level,Reading,Can Read Std II Level Text,Std V,66.6
+2018,Punjab,State Level,Reading,Can Read Std II Level Text,Std VIII,85.1
+2022,Punjab,State Level,Reading,Can Read Std II Level Text,Std VIII,85.4
+2024,Punjab,State Level,Reading,Can Read Std II Level Text,Std VIII,82.2
+2018,Rajasthan,State Level,Arithmetic,Can Do At Least Subtraction,Std III,17.3
+2022,Rajasthan,State Level,Arithmetic,Can Do At Least Subtraction,Std III,11.8
+2024,Rajasthan,State Level,Arithmetic,Can Do At Least Subtraction,Std III,20.0
+2018,Rajasthan,State Level,Arithmetic,Can Do Division,Std V,23.3
+2022,Rajasthan,State Level,Arithmetic,Can Do Division,Std V,13.3
+2024,Rajasthan,State Level,Arithmetic,Can Do Division,Std V,21.9
+2018,Rajasthan,State Level,Arithmetic,Can Do Division,Std VIII,41.6
+2022,Rajasthan,State Level,Arithmetic,Can Do Division,Std VIII,35.6
+2024,Rajasthan,State Level,Arithmetic,Can Do Division,Std VIII,33.3
+2018,Rajasthan,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),60.0
+2022,Rajasthan,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),68.5
+2024,Rajasthan,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),59.3
+2018,Rajasthan,State Level,Enrollment,Not Enrolled in School,Age 15-16,15.7
+2022,Rajasthan,State Level,Enrollment,Not Enrolled in School,Age 15-16,8.8
+2024,Rajasthan,State Level,Enrollment,Not Enrolled in School,Age 15-16,11.3
+2018,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std III,20.4
+2022,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std III,14.2
+2024,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std III,18.6
+2018,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std V,49.1
+2022,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std V,38.2
+2024,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std V,47.6
+2018,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std VIII,78.3
+2022,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std VIII,71.6
+2024,Rajasthan,State Level,Reading,Can Read Std II Level Text,Std VIII,69.1
+2018,Sikkim,State Level,Arithmetic,Can Do At Least Subtraction,Std III,41.0
+2022,Sikkim,State Level,Arithmetic,Can Do At Least Subtraction,Std III,43.3
+2024,Sikkim,State Level,Arithmetic,Can Do At Least Subtraction,Std III,40.3
+2018,Sikkim,State Level,Arithmetic,Can Do Division,Std V,12.5
+2022,Sikkim,State Level,Arithmetic,Can Do Division,Std V,19.2
+2024,Sikkim,State Level,Arithmetic,Can Do Division,Std V,18.9
+2018,Sikkim,State Level,Arithmetic,Can Do Division,Std VIII,44.6
+2022,Sikkim,State Level,Arithmetic,Can Do Division,Std VIII,45.1
+2024,Sikkim,State Level,Arithmetic,Can Do Division,Std VIII,27.6
+2018,Sikkim,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),68.6
+2022,Sikkim,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),75.2
+2024,Sikkim,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),69.0
+2018,Sikkim,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.9
+2022,Sikkim,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.6
+2024,Sikkim,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.3
+2018,Sikkim,State Level,Reading,Can Read Std II Level Text,Std III,29.4
+2022,Sikkim,State Level,Reading,Can Read Std II Level Text,Std III,16.7
+2024,Sikkim,State Level,Reading,Can Read Std II Level Text,Std III,30.4
+2018,Sikkim,State Level,Reading,Can Read Std II Level Text,Std V,41.7
+2022,Sikkim,State Level,Reading,Can Read Std II Level Text,Std V,31.5
+2024,Sikkim,State Level,Reading,Can Read Std II Level Text,Std V,53.5
+2018,Sikkim,State Level,Reading,Can Read Std II Level Text,Std VIII,79.0
+2022,Sikkim,State Level,Reading,Can Read Std II Level Text,Std VIII,66.8
+2024,Sikkim,State Level,Reading,Can Read Std II Level Text,Std VIII,76.5
+2018,Tamil Nadu,State Level,Arithmetic,Can Do At Least Subtraction,Std III,26.0
+2022,Tamil Nadu,State Level,Arithmetic,Can Do At Least Subtraction,Std III,11.2
+2024,Tamil Nadu,State Level,Arithmetic,Can Do At Least Subtraction,Std III,27.7
+2018,Tamil Nadu,State Level,Arithmetic,Can Do Division,Std V,25.4
+2022,Tamil Nadu,State Level,Arithmetic,Can Do Division,Std V,14.9
+2024,Tamil Nadu,State Level,Arithmetic,Can Do Division,Std V,20.8
+2018,Tamil Nadu,State Level,Arithmetic,Can Do Division,Std VIII,50.2
+2022,Tamil Nadu,State Level,Arithmetic,Can Do Division,Std VIII,44.4
+2024,Tamil Nadu,State Level,Arithmetic,Can Do Division,Std VIII,40.0
+2018,Tamil Nadu,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),67.4
+2022,Tamil Nadu,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),75.7
+2024,Tamil Nadu,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),68.7
+2018,Tamil Nadu,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.3
+2022,Tamil Nadu,State Level,Enrollment,Not Enrolled in School,Age 15-16,1.9
+2024,Tamil Nadu,State Level,Enrollment,Not Enrolled in School,Age 15-16,1.8
+2018,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std III,10.2
+2022,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std III,4.8
+2024,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std III,12.0
+2018,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std V,40.7
+2022,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std V,25.2
+2024,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std V,35.6
+2018,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std VIII,73.2
+2022,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std VIII,63.0
+2024,Tamil Nadu,State Level,Reading,Can Read Std II Level Text,Std VIII,64.2
+2018,Telangana,State Level,Arithmetic,Can Do At Least Subtraction,Std III,34.3
+2022,Telangana,State Level,Arithmetic,Can Do At Least Subtraction,Std III,28.5
+2024,Telangana,State Level,Arithmetic,Can Do At Least Subtraction,Std III,30.9
+2018,Telangana,State Level,Arithmetic,Can Do Division,Std V,27.1
+2022,Telangana,State Level,Arithmetic,Can Do Division,Std V,22.7
+2024,Telangana,State Level,Arithmetic,Can Do Division,Std V,25.2
+2018,Telangana,State Level,Arithmetic,Can Do Division,Std VIII,48.3
+2022,Telangana,State Level,Arithmetic,Can Do Division,Std VIII,44.6
+2024,Telangana,State Level,Arithmetic,Can Do Division,Std VIII,41.1
+2018,Telangana,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),57.4
+2022,Telangana,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),70.1
+2024,Telangana,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),59.8
+2018,Telangana,State Level,Enrollment,Not Enrolled in School,Age 15-16,5.1
+2022,Telangana,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.5
+2024,Telangana,State Level,Enrollment,Not Enrolled in School,Age 15-16,2.5
+2018,Telangana,State Level,Reading,Can Read Std II Level Text,Std III,18.0
+2022,Telangana,State Level,Reading,Can Read Std II Level Text,Std III,5.1
+2024,Telangana,State Level,Reading,Can Read Std II Level Text,Std III,6.2
+2018,Telangana,State Level,Reading,Can Read Std II Level Text,Std V,43.7
+2022,Telangana,State Level,Reading,Can Read Std II Level Text,Std V,31.7
+2024,Telangana,State Level,Reading,Can Read Std II Level Text,Std V,31.6
+2018,Telangana,State Level,Reading,Can Read Std II Level Text,Std VIII,69.0
+2022,Telangana,State Level,Reading,Can Read Std II Level Text,Std VIII,61.8
+2024,Telangana,State Level,Reading,Can Read Std II Level Text,Std VIII,56.4
+2018,Tripura,State Level,Arithmetic,Can Do At Least Subtraction,Std III,34.8
+2022,Tripura,State Level,Arithmetic,Can Do At Least Subtraction,Std III,31.6
+2024,Tripura,State Level,Arithmetic,Can Do At Least Subtraction,Std III,33.2
+2018,Tripura,State Level,Arithmetic,Can Do Division,Std V,19.2
+2022,Tripura,State Level,Arithmetic,Can Do Division,Std V,17.2
+2024,Tripura,State Level,Arithmetic,Can Do Division,Std V,22.0
+2018,Tripura,State Level,Arithmetic,Can Do Division,Std VIII,30.7
+2022,Tripura,State Level,Arithmetic,Can Do Division,Std VIII,43.8
+2024,Tripura,State Level,Arithmetic,Can Do Division,Std VIII,39.4
+2018,Tripura,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),85.2
+2022,Tripura,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),86.1
+2024,Tripura,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),73.8
+2018,Tripura,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.9
+2022,Tripura,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.6
+2024,Tripura,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.4
+2018,Tripura,State Level,Reading,Can Read Std II Level Text,Std III,25.6
+2022,Tripura,State Level,Reading,Can Read Std II Level Text,Std III,20.3
+2024,Tripura,State Level,Reading,Can Read Std II Level Text,Std III,20.9
+2018,Tripura,State Level,Reading,Can Read Std II Level Text,Std V,45.0
+2022,Tripura,State Level,Reading,Can Read Std II Level Text,Std V,46.7
+2024,Tripura,State Level,Reading,Can Read Std II Level Text,Std V,40.7
+2018,Tripura,State Level,Reading,Can Read Std II Level Text,Std VIII,68.3
+2022,Tripura,State Level,Reading,Can Read Std II Level Text,Std VIII,66.4
+2024,Tripura,State Level,Reading,Can Read Std II Level Text,Std VIII,68.8
+2018,Uttar Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,26.6
+2022,Uttar Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,28.7
+2024,Uttar Pradesh,State Level,Arithmetic,Can Do At Least Subtraction,Std III,40.5
+2018,Uttar Pradesh,State Level,Arithmetic,Can Do Division,Std V,29.6
+2022,Uttar Pradesh,State Level,Arithmetic,Can Do Division,Std V,31.6
+2024,Uttar Pradesh,State Level,Arithmetic,Can Do Division,Std V,39.4
+2018,Uttar Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,44.4
+2022,Uttar Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,49.4
+2024,Uttar Pradesh,State Level,Arithmetic,Can Do Division,Std VIII,55.2
+2018,Uttar Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),44.3
+2022,Uttar Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),59.6
+2024,Uttar Pradesh,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),49.1
+2018,Uttar Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,19.1
+2022,Uttar Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,12.3
+2024,Uttar Pradesh,State Level,Enrollment,Not Enrolled in School,Age 15-16,13.0
+2018,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,28.1
+2022,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,24.0
+2024,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std III,34.3
+2018,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,52.0
+2022,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,46.3
+2024,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std V,56.4
+2018,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,73.7
+2022,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,70.6
+2024,Uttar Pradesh,State Level,Reading,Can Read Std II Level Text,Std VIII,75.1
+2018,Uttarakhand,State Level,Arithmetic,Can Do At Least Subtraction,Std III,32.3
+2022,Uttarakhand,State Level,Arithmetic,Can Do At Least Subtraction,Std III,23.6
+2024,Uttarakhand,State Level,Arithmetic,Can Do At Least Subtraction,Std III,36.0
+2018,Uttarakhand,State Level,Arithmetic,Can Do Division,Std V,37.5
+2022,Uttarakhand,State Level,Arithmetic,Can Do Division,Std V,30.6
+2024,Uttarakhand,State Level,Arithmetic,Can Do Division,Std V,39.8
+2018,Uttarakhand,State Level,Arithmetic,Can Do Division,Std VIII,48.6
+2022,Uttarakhand,State Level,Arithmetic,Can Do Division,Std VIII,44.4
+2024,Uttarakhand,State Level,Arithmetic,Can Do Division,Std VIII,52.5
+2018,Uttarakhand,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),55.0
+2022,Uttarakhand,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),61.5
+2024,Uttarakhand,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),62.8
+2018,Uttarakhand,State Level,Enrollment,Not Enrolled in School,Age 15-16,6.9
+2022,Uttarakhand,State Level,Enrollment,Not Enrolled in School,Age 15-16,3.8
+2024,Uttarakhand,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.3
+2018,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std III,34.5
+2022,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std III,27.8
+2024,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std III,39.4
+2018,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std V,64.3
+2022,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std V,53.6
+2024,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std V,63.9
+2018,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std VIII,83.8
+2022,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std VIII,82.2
+2024,Uttarakhand,State Level,Reading,Can Read Std II Level Text,Std VIII,82.2
+2018,West Bengal,State Level,Arithmetic,Can Do At Least Subtraction,Std III,38.6
+2022,West Bengal,State Level,Arithmetic,Can Do At Least Subtraction,Std III,34.2
+2024,West Bengal,State Level,Arithmetic,Can Do At Least Subtraction,Std III,40.9
+2018,West Bengal,State Level,Arithmetic,Can Do Division,Std V,29.7
+2022,West Bengal,State Level,Arithmetic,Can Do Division,Std V,27.5
+2024,West Bengal,State Level,Arithmetic,Can Do Division,Std V,35.0
+2018,West Bengal,State Level,Arithmetic,Can Do Division,Std VIII,28.7
+2022,West Bengal,State Level,Arithmetic,Can Do Division,Std VIII,31.8
+2024,West Bengal,State Level,Arithmetic,Can Do Division,Std VIII,33.7
+2018,West Bengal,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),88.1
+2022,West Bengal,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),92.2
+2024,West Bengal,State Level,Enrollment,Enrolled in Govt School,All (6-14 yrs),89.6
+2018,West Bengal,State Level,Enrollment,Not Enrolled in School,Age 15-16,11.7
+2022,West Bengal,State Level,Enrollment,Not Enrolled in School,Age 15-16,4.9
+2024,West Bengal,State Level,Enrollment,Not Enrolled in School,Age 15-16,5.4
+2018,West Bengal,State Level,Reading,Can Read Std II Level Text,Std III,39.9
+2022,West Bengal,State Level,Reading,Can Read Std II Level Text,Std III,33.0
+2024,West Bengal,State Level,Reading,Can Read Std II Level Text,Std III,36.3
+2018,West Bengal,State Level,Reading,Can Read Std II Level Text,Std V,50.7
+2022,West Bengal,State Level,Reading,Can Read Std II Level Text,Std V,47.3
+2024,West Bengal,State Level,Reading,Can Read Std II Level Text,Std V,54.6
+2018,West Bengal,State Level,Reading,Can Read Std II Level Text,Std VIII,61.8
+2022,West Bengal,State Level,Reading,Can Read Std II Level Text,Std VIII,69.2
+2024,West Bengal,State Level,Reading,Can Read Std II Level Text,Std VIII,71.3
+2018,Himachal Pradesh,Himachal Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,79.1,
+2022,Himachal Pradesh,Himachal Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,78.1,
+2024,Himachal Pradesh,Himachal Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,79.7,
+2018,Himachal Pradesh,Himachal Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),68.4,
+2022,Himachal Pradesh,Himachal Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),72.4,
+2024,Himachal Pradesh,Himachal Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),71.1,
+2018,Himachal Pradesh,Himachal Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),0.8,
+2022,Himachal Pradesh,Himachal Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),0.5,
+2024,Himachal Pradesh,Himachal Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),0.5,
+2018,Himachal Pradesh,Kangra,Can Do At Least Subtraction,Std III-V,59.4,
+2022,Himachal Pradesh,Kangra,Can Do At Least Subtraction,Std III-V,53.6,
+2024,Himachal Pradesh,Kangra,Can Do At Least Subtraction,Std III-V,64.5,
+2018,Himachal Pradesh,Kangra,Can Do Division,Std VI-VIII,56.4,
+2022,Himachal Pradesh,Kangra,Can Do Division,Std VI-VIII,45.0,
+2024,Himachal Pradesh,Kangra,Can Do Division,Std VI-VIII,54.1,
+2018,Himachal Pradesh,Kangra,Can Read Std II Level Text,Std III-V,57.2,
+2022,Himachal Pradesh,Kangra,Can Read Std II Level Text,Std III-V,37.5,
+2024,Himachal Pradesh,Kangra,Can Read Std II Level Text,Std III-V,56.0,
+2018,Himachal Pradesh,Kangra,Can Read Std II Level Text,Std VI-VIII,86.6,
+2022,Himachal Pradesh,Kangra,Can Read Std II Level Text,Std VI-VIII,78.9,
+2024,Himachal Pradesh,Kangra,Can Read Std II Level Text,Std VI-VIII,81.6,
+2018,Himachal Pradesh,Kangra,Enrolled in Govt School,All (6-14 yrs),54.6,
+2022,Himachal Pradesh,Kangra,Enrolled in Govt School,All (6-14 yrs),63.1,
+2024,Himachal Pradesh,Kangra,Enrolled in Govt School,All (6-14 yrs),51.9,
+2018,Himachal Pradesh,Kangra,Not Enrolled in School,All (6-14 yrs),0.5,
+2022,Himachal Pradesh,Kangra,Not Enrolled in School,All (6-14 yrs),0.2,
+2024,Himachal Pradesh,Kangra,Not Enrolled in School,All (6-14 yrs),0.3,
+2018,Himachal Pradesh,Mandi,Can Do At Least Subtraction,Std III-V,72.8,
+2022,Himachal Pradesh,Mandi,Can Do At Least Subtraction,Std III-V,62.3,
+2024,Himachal Pradesh,Mandi,Can Do At Least Subtraction,Std III-V,69.9,
+2018,Himachal Pradesh,Mandi,Can Do Division,Std VI-VIII,60.8,
+2022,Himachal Pradesh,Mandi,Can Do Division,Std VI-VIII,54.8,
+2024,Himachal Pradesh,Mandi,Can Do Division,Std VI-VIII,56.1,
+2018,Himachal Pradesh,Mandi,Can Read Std II Level Text,Std III-V,68.4,
+2022,Himachal Pradesh,Mandi,Can Read Std II Level Text,Std III-V,52.8,
+2024,Himachal Pradesh,Mandi,Can Read Std II Level Text,Std III-V,63.1,
+2018,Himachal Pradesh,Mandi,Can Read Std II Level Text,Std VI-VIII,85.9,
+2022,Himachal Pradesh,Mandi,Can Read Std II Level Text,Std VI-VIII,86.6,
+2024,Himachal Pradesh,Mandi,Can Read Std II Level Text,Std VI-VIII,88.6,
+2018,Himachal Pradesh,Mandi,Enrolled in Govt School,All (6-14 yrs),59.8,
+2022,Himachal Pradesh,Mandi,Enrolled in Govt School,All (6-14 yrs),65.5,
+2024,Himachal Pradesh,Mandi,Enrolled in Govt School,All (6-14 yrs),62.9,
+2018,Himachal Pradesh,Mandi,Not Enrolled in School,All (6-14 yrs),0.2,
+2022,Himachal Pradesh,Mandi,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,Himachal Pradesh,Mandi,Not Enrolled in School,All (6-14 yrs),0.1,
+2018,Himachal Pradesh,Shimla,Can Do At Least Subtraction,Std III-V,65.6,
+2022,Himachal Pradesh,Shimla,Can Do At Least Subtraction,Std III-V,52.5,
+2024,Himachal Pradesh,Shimla,Can Do At Least Subtraction,Std III-V,65.5,
+2018,Himachal Pradesh,Shimla,Can Do Division,Std VI-VIII,53.6,
+2022,Himachal Pradesh,Shimla,Can Do Division,Std VI-VIII,42.3,
+2024,Himachal Pradesh,Shimla,Can Do Division,Std VI-VIII,51.7,
+2018,Himachal Pradesh,Shimla,Can Read Std II Level Text,Std III-V,69.5,
+2022,Himachal Pradesh,Shimla,Can Read Std II Level Text,Std III-V,50.0,
+2024,Himachal Pradesh,Shimla,Can Read Std II Level Text,Std III-V,67.9,
+2018,Himachal Pradesh,Shimla,Can Read Std II Level Text,Std VI-VIII,87.2,
+2022,Himachal Pradesh,Shimla,Can Read Std II Level Text,Std VI-VIII,80.4,
+2024,Himachal Pradesh,Shimla,Can Read Std II Level Text,Std VI-VIII,84.8,
+2018,Himachal Pradesh,Shimla,Enrolled in Govt School,All (6-14 yrs),64.4,
+2022,Himachal Pradesh,Shimla,Enrolled in Govt School,All (6-14 yrs),73.5,
+2024,Himachal Pradesh,Shimla,Enrolled in Govt School,All (6-14 yrs),64.4,
+2018,Himachal Pradesh,Shimla,Not Enrolled in School,All (6-14 yrs),0.6,
+2022,Himachal Pradesh,Shimla,Not Enrolled in School,All (6-14 yrs),0.4,
+2024,Himachal Pradesh,Shimla,Not Enrolled in School,All (6-14 yrs),0.9,
+2018,Jharkhand,Jharkhand (State Total),Can Do At Least Subtraction,Std III-V,32.3,
+2022,Jharkhand,Jharkhand (State Total),Can Do At Least Subtraction,Std III-V,36.2,
+2024,Jharkhand,Jharkhand (State Total),Can Do At Least Subtraction,Std III-V,43.8,
+2018,Jharkhand,Jharkhand (State Total),Can Do Division,Std VI-VIII,35.6,
+2022,Jharkhand,Jharkhand (State Total),Can Do Division,Std VI-VIII,39.2,
+2024,Jharkhand,Jharkhand (State Total),Can Do Division,Std VI-VIII,43.4,
+2018,Jharkhand,Jharkhand (State Total),Can Read Std II Level Text,Std III-V,27.1,
+2022,Jharkhand,Jharkhand (State Total),Can Read Std II Level Text,Std III-V,25.3,
+2024,Jharkhand,Jharkhand (State Total),Can Read Std II Level Text,Std III-V,32.0,
+2018,Jharkhand,Jharkhand (State Total),Can Read Std II Level Text,Std VI-VIII,57.3,
+2022,Jharkhand,Jharkhand (State Total),Can Read Std II Level Text,Std VI-VIII,55.7,
+2024,Jharkhand,Jharkhand (State Total),Can Read Std II Level Text,Std VI-VIII,61.0,
+2018,Jharkhand,Jharkhand (State Total),Enrolled in Govt School,All (6-14 yrs),78.0,
+2022,Jharkhand,Jharkhand (State Total),Enrolled in Govt School,All (6-14 yrs),83.3,
+2024,Jharkhand,Jharkhand (State Total),Enrolled in Govt School,All (6-14 yrs),77.4,
+2018,Jharkhand,Jharkhand (State Total),Not Enrolled in School,All (6-14 yrs),2.6,
+2022,Jharkhand,Jharkhand (State Total),Not Enrolled in School,All (6-14 yrs),1.7,
+2024,Jharkhand,Jharkhand (State Total),Not Enrolled in School,All (6-14 yrs),1.5,
+2018,Jharkhand,Kolhan,Can Do At Least Subtraction,Std III-V,31.3,
+2022,Jharkhand,Kolhan,Can Do At Least Subtraction,Std III-V,32.0,
+2024,Jharkhand,Kolhan,Can Do At Least Subtraction,Std III-V,40.4,
+2018,Jharkhand,Kolhan,Can Do Division,Std VI-VIII,31.8,
+2022,Jharkhand,Kolhan,Can Do Division,Std VI-VIII,29.7,
+2024,Jharkhand,Kolhan,Can Do Division,Std VI-VIII,31.8,
+2018,Jharkhand,Kolhan,Can Read Std II Level Text,Std III-V,27.0,
+2022,Jharkhand,Kolhan,Can Read Std II Level Text,Std III-V,18.6,
+2024,Jharkhand,Kolhan,Can Read Std II Level Text,Std III-V,29.6,
+2018,Jharkhand,Kolhan,Can Read Std II Level Text,Std VI-VIII,53.1,
+2022,Jharkhand,Kolhan,Can Read Std II Level Text,Std VI-VIII,42.4,
+2024,Jharkhand,Kolhan,Can Read Std II Level Text,Std VI-VIII,49.7,
+2018,Jharkhand,Kolhan,Enrolled in Govt School,All (6-14 yrs),83.9,
+2022,Jharkhand,Kolhan,Enrolled in Govt School,All (6-14 yrs),89.7,
+2024,Jharkhand,Kolhan,Enrolled in Govt School,All (6-14 yrs),84.2,
+2018,Jharkhand,Kolhan,Not Enrolled in School,All (6-14 yrs),4.6,
+2022,Jharkhand,Kolhan,Not Enrolled in School,All (6-14 yrs),1.8,
+2024,Jharkhand,Kolhan,Not Enrolled in School,All (6-14 yrs),2.8,
+2018,Jharkhand,North Chota Nagpur,Can Do At Least Subtraction,Std III-V,35.3,
+2022,Jharkhand,North Chota Nagpur,Can Do At Least Subtraction,Std III-V,45.1,
+2024,Jharkhand,North Chota Nagpur,Can Do At Least Subtraction,Std III-V,55.2,
+2018,Jharkhand,North Chota Nagpur,Can Do Division,Std VI-VIII,39.7,
+2022,Jharkhand,North Chota Nagpur,Can Do Division,Std VI-VIII,48.4,
+2024,Jharkhand,North Chota Nagpur,Can Do Division,Std VI-VIII,55.2,
+2018,Jharkhand,North Chota Nagpur,Can Read Std II Level Text,Std III-V,30.7,
+2022,Jharkhand,North Chota Nagpur,Can Read Std II Level Text,Std III-V,35.2,
+2024,Jharkhand,North Chota Nagpur,Can Read Std II Level Text,Std III-V,37.9,
+2018,Jharkhand,North Chota Nagpur,Can Read Std II Level Text,Std VI-VIII,62.3,
+2022,Jharkhand,North Chota Nagpur,Can Read Std II Level Text,Std VI-VIII,66.3,
+2024,Jharkhand,North Chota Nagpur,Can Read Std II Level Text,Std VI-VIII,70.5,
+2018,Jharkhand,North Chota Nagpur,Enrolled in Govt School,All (6-14 yrs),73.7,
+2022,Jharkhand,North Chota Nagpur,Enrolled in Govt School,All (6-14 yrs),75.2,
+2024,Jharkhand,North Chota Nagpur,Enrolled in Govt School,All (6-14 yrs),71.2,
+2018,Jharkhand,North Chota Nagpur,Not Enrolled in School,All (6-14 yrs),1.4,
+2022,Jharkhand,North Chota Nagpur,Not Enrolled in School,All (6-14 yrs),0.8,
+2024,Jharkhand,North Chota Nagpur,Not Enrolled in School,All (6-14 yrs),0.6,
+2018,Jharkhand,Palamu,Can Do At Least Subtraction,Std III-V,31.5,
+2022,Jharkhand,Palamu,Can Do At Least Subtraction,Std III-V,32.2,
+2024,Jharkhand,Palamu,Can Do At Least Subtraction,Std III-V,36.5,
+2018,Jharkhand,Palamu,Can Do Division,Std VI-VIII,41.3,
+2022,Jharkhand,Palamu,Can Do Division,Std VI-VIII,39.9,
+2024,Jharkhand,Palamu,Can Do Division,Std VI-VIII,39.7,
+2018,Jharkhand,Palamu,Can Read Std II Level Text,Std III-V,25.8,
+2022,Jharkhand,Palamu,Can Read Std II Level Text,Std III-V,23.8,
+2024,Jharkhand,Palamu,Can Read Std II Level Text,Std III-V,28.0,
+2018,Jharkhand,Palamu,Can Read Std II Level Text,Std VI-VIII,58.3,
+2022,Jharkhand,Palamu,Can Read Std II Level Text,Std VI-VIII,51.4,
+2024,Jharkhand,Palamu,Can Read Std II Level Text,Std VI-VIII,57.2,
+2018,Jharkhand,Palamu,Enrolled in Govt School,All (6-14 yrs),82.7,
+2022,Jharkhand,Palamu,Enrolled in Govt School,All (6-14 yrs),88.3,
+2024,Jharkhand,Palamu,Enrolled in Govt School,All (6-14 yrs),85.1,
+2018,Jharkhand,Palamu,Not Enrolled in School,All (6-14 yrs),2.2,
+2022,Jharkhand,Palamu,Not Enrolled in School,All (6-14 yrs),1.7,
+2024,Jharkhand,Palamu,Not Enrolled in School,All (6-14 yrs),1.1,
+2018,Jharkhand,Santhal Pargana,Can Do At Least Subtraction,Std III-V,29.9,
+2022,Jharkhand,Santhal Pargana,Can Do At Least Subtraction,Std III-V,34.0,
+2024,Jharkhand,Santhal Pargana,Can Do At Least Subtraction,Std III-V,36.3,
+2018,Jharkhand,Santhal Pargana,Can Do Division,Std VI-VIII,31.4,
+2022,Jharkhand,Santhal Pargana,Can Do Division,Std VI-VIII,37.5,
+2024,Jharkhand,Santhal Pargana,Can Do Division,Std VI-VIII,38.6,
+2018,Jharkhand,Santhal Pargana,Can Read Std II Level Text,Std III-V,21.2,
+2022,Jharkhand,Santhal Pargana,Can Read Std II Level Text,Std III-V,21.0,
+2024,Jharkhand,Santhal Pargana,Can Read Std II Level Text,Std III-V,23.9,
+2018,Jharkhand,Santhal Pargana,Can Read Std II Level Text,Std VI-VIII,48.3,
+2022,Jharkhand,Santhal Pargana,Can Read Std II Level Text,Std VI-VIII,53.2,
+2024,Jharkhand,Santhal Pargana,Can Read Std II Level Text,Std VI-VIII,52.1,
+2018,Jharkhand,Santhal Pargana,Enrolled in Govt School,All (6-14 yrs),84.8,
+2022,Jharkhand,Santhal Pargana,Enrolled in Govt School,All (6-14 yrs),91.1,
+2024,Jharkhand,Santhal Pargana,Enrolled in Govt School,All (6-14 yrs),85.3,
+2018,Jharkhand,Santhal Pargana,Not Enrolled in School,All (6-14 yrs),3.5,
+2022,Jharkhand,Santhal Pargana,Not Enrolled in School,All (6-14 yrs),2.8,
+2024,Jharkhand,Santhal Pargana,Not Enrolled in School,All (6-14 yrs),2.7,
+2018,Jharkhand,South Chota Nagpur,Can Do At Least Subtraction,Std III-V,32.1,
+2022,Jharkhand,South Chota Nagpur,Can Do At Least Subtraction,Std III-V,29.9,
+2024,Jharkhand,South Chota Nagpur,Can Do At Least Subtraction,Std III-V,38.8,
+2018,Jharkhand,South Chota Nagpur,Can Do Division,Std VI-VIII,29.0,
+2022,Jharkhand,South Chota Nagpur,Can Do Division,Std VI-VIII,30.5,
+2024,Jharkhand,South Chota Nagpur,Can Do Division,Std VI-VIII,29.4,
+2018,Jharkhand,South Chota Nagpur,Can Read Std II Level Text,Std III-V,32.8,
+2022,Jharkhand,South Chota Nagpur,Can Read Std II Level Text,Std III-V,21.4,
+2024,Jharkhand,South Chota Nagpur,Can Read Std II Level Text,Std III-V,36.7,
+2018,Jharkhand,South Chota Nagpur,Can Read Std II Level Text,Std VI-VIII,63.5,
+2022,Jharkhand,South Chota Nagpur,Can Read Std II Level Text,Std VI-VIII,56.9,
+2024,Jharkhand,South Chota Nagpur,Can Read Std II Level Text,Std VI-VIII,62.6,
+2018,Jharkhand,South Chota Nagpur,Enrolled in Govt School,All (6-14 yrs),64.7,
+2022,Jharkhand,South Chota Nagpur,Enrolled in Govt School,All (6-14 yrs),75.2,
+2024,Jharkhand,South Chota Nagpur,Enrolled in Govt School,All (6-14 yrs),65.1,
+2018,Jharkhand,South Chota Nagpur,Not Enrolled in School,All (6-14 yrs),2.5,
+2022,Jharkhand,South Chota Nagpur,Not Enrolled in School,All (6-14 yrs),1.3,
+2024,Jharkhand,South Chota Nagpur,Not Enrolled in School,All (6-14 yrs),1.0,
+2018,Karnataka,Bangalore,Can Do At Least Subtraction,Std III-V,44.9,
+2022,Karnataka,Bangalore,Can Do At Least Subtraction,Std III-V,41.0,
+2024,Karnataka,Bangalore,Can Do At Least Subtraction,Std III-V,46.3,
+2018,Karnataka,Bangalore,Can Do Division,Std VI-VIII,37.1,
+2022,Karnataka,Bangalore,Can Do Division,Std VI-VIII,28.8,
+2024,Karnataka,Bangalore,Can Do Division,Std VI-VIII,35.3,
+2018,Karnataka,Bangalore,Can Read Std II Level Text,Std III-V,30.4,
+2022,Karnataka,Bangalore,Can Read Std II Level Text,Std III-V,19.7,
+2024,Karnataka,Bangalore,Can Read Std II Level Text,Std III-V,23.3,
+2018,Karnataka,Bangalore,Can Read Std II Level Text,Std VI-VIII,59.3,
+2022,Karnataka,Bangalore,Can Read Std II Level Text,Std VI-VIII,49.6,
+2024,Karnataka,Bangalore,Can Read Std II Level Text,Std VI-VIII,52.5,
+2018,Karnataka,Bangalore,Enrolled in Govt School,All (6-14 yrs),65.4,
+2022,Karnataka,Bangalore,Enrolled in Govt School,All (6-14 yrs),74.0,
+2024,Karnataka,Bangalore,Enrolled in Govt School,All (6-14 yrs),67.7,
+2018,Karnataka,Bangalore,Not Enrolled in School,All (6-14 yrs),0.5,
+2022,Karnataka,Bangalore,Not Enrolled in School,All (6-14 yrs),0.1,
+2024,Karnataka,Bangalore,Not Enrolled in School,All (6-14 yrs),0.2,
+2018,Karnataka,Belgaum,Can Do At Least Subtraction,Std III-V,38.4,
+2022,Karnataka,Belgaum,Can Do At Least Subtraction,Std III-V,33.3,
+2024,Karnataka,Belgaum,Can Do At Least Subtraction,Std III-V,36.0,
+2018,Karnataka,Belgaum,Can Do Division,Std VI-VIII,32.4,
+2022,Karnataka,Belgaum,Can Do Division,Std VI-VIII,31.8,
+2024,Karnataka,Belgaum,Can Do Division,Std VI-VIII,33.0,
+2018,Karnataka,Belgaum,Can Read Std II Level Text,Std III-V,35.2,
+2022,Karnataka,Belgaum,Can Read Std II Level Text,Std III-V,21.7,
+2024,Karnataka,Belgaum,Can Read Std II Level Text,Std III-V,25.1,
+2018,Karnataka,Belgaum,Can Read Std II Level Text,Std VI-VIII,63.3,
+2022,Karnataka,Belgaum,Can Read Std II Level Text,Std VI-VIII,54.4,
+2024,Karnataka,Belgaum,Can Read Std II Level Text,Std VI-VIII,48.6,
+2018,Karnataka,Belgaum,Enrolled in Govt School,All (6-14 yrs),75.2,
+2022,Karnataka,Belgaum,Enrolled in Govt School,All (6-14 yrs),78.1,
+2024,Karnataka,Belgaum,Enrolled in Govt School,All (6-14 yrs),73.5,
+2018,Karnataka,Belgaum,Not Enrolled in School,All (6-14 yrs),0.5,
+2022,Karnataka,Belgaum,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,Karnataka,Belgaum,Not Enrolled in School,All (6-14 yrs),0.4,
+2018,Karnataka,Kalaburagi,Can Do At Least Subtraction,Std III-V,29.7,
+2022,Karnataka,Kalaburagi,Can Do At Least Subtraction,Std III-V,20.6,
+2024,Karnataka,Kalaburagi,Can Do At Least Subtraction,Std III-V,30.0,
+2018,Karnataka,Kalaburagi,Can Do Division,Std VI-VIII,25.5,
+2022,Karnataka,Kalaburagi,Can Do Division,Std VI-VIII,15.3,
+2024,Karnataka,Kalaburagi,Can Do Division,Std VI-VIII,25.2,
+2018,Karnataka,Kalaburagi,Can Read Std II Level Text,Std III-V,23.0,
+2022,Karnataka,Kalaburagi,Can Read Std II Level Text,Std III-V,10.9,
+2024,Karnataka,Kalaburagi,Can Read Std II Level Text,Std III-V,17.6,
+2018,Karnataka,Kalaburagi,Can Read Std II Level Text,Std VI-VIII,55.7,
+2022,Karnataka,Kalaburagi,Can Read Std II Level Text,Std VI-VIII,31.2,
+2024,Karnataka,Kalaburagi,Can Read Std II Level Text,Std VI-VIII,43.6,
+2018,Karnataka,Kalaburagi,Enrolled in Govt School,All (6-14 yrs),74.7,
+2022,Karnataka,Kalaburagi,Enrolled in Govt School,All (6-14 yrs),82.0,
+2024,Karnataka,Kalaburagi,Enrolled in Govt School,All (6-14 yrs),78.5,
+2018,Karnataka,Kalaburagi,Not Enrolled in School,All (6-14 yrs),1.6,
+2022,Karnataka,Kalaburagi,Not Enrolled in School,All (6-14 yrs),0.4,
+2024,Karnataka,Kalaburagi,Not Enrolled in School,All (6-14 yrs),0.6,
+2018,Karnataka,Karnataka (State Total),Can Do At Least Subtraction,Std III-V,42.5,
+2022,Karnataka,Karnataka (State Total),Can Do At Least Subtraction,Std III-V,50.6,
+2024,Karnataka,Karnataka (State Total),Can Do At Least Subtraction,Std III-V,60.2,
+2018,Karnataka,Karnataka (State Total),Can Do Division,Std VI-VIII,38.6,
+2022,Karnataka,Karnataka (State Total),Can Do Division,Std VI-VIII,47.8,
+2024,Karnataka,Karnataka (State Total),Can Do Division,Std VI-VIII,54.3,
+2018,Karnataka,Karnataka (State Total),Can Read Std II Level Text,Std III-V,34.0,
+2022,Karnataka,Karnataka (State Total),Can Read Std II Level Text,Std III-V,35.2,
+2024,Karnataka,Karnataka (State Total),Can Read Std II Level Text,Std III-V,38.5,
+2018,Karnataka,Karnataka (State Total),Can Read Std II Level Text,Std VI-VIII,57.5,
+2022,Karnataka,Karnataka (State Total),Can Read Std II Level Text,Std VI-VIII,63.9,
+2024,Karnataka,Karnataka (State Total),Can Read Std II Level Text,Std VI-VIII,65.6,
+2018,Karnataka,Karnataka (State Total),Enrolled in Govt School,All (6-14 yrs),68.1,
+2022,Karnataka,Karnataka (State Total),Enrolled in Govt School,All (6-14 yrs),71.9,
+2024,Karnataka,Karnataka (State Total),Enrolled in Govt School,All (6-14 yrs),64.4,
+2018,Karnataka,Karnataka (State Total),Not Enrolled in School,All (6-14 yrs),0.9,
+2022,Karnataka,Karnataka (State Total),Not Enrolled in School,All (6-14 yrs),0.8,
+2024,Karnataka,Karnataka (State Total),Not Enrolled in School,All (6-14 yrs),0.5,
+2018,Karnataka,Mysore,Can Do At Least Subtraction,Std III-V,51.0,
+2022,Karnataka,Mysore,Can Do At Least Subtraction,Std III-V,49.8,
+2024,Karnataka,Mysore,Can Do At Least Subtraction,Std III-V,51.8,
+2018,Karnataka,Mysore,Can Do Division,Std VI-VIII,40.3,
+2022,Karnataka,Mysore,Can Do Division,Std VI-VIII,39.6,
+2024,Karnataka,Mysore,Can Do Division,Std VI-VIII,40.6,
+2018,Karnataka,Mysore,Can Read Std II Level Text,Std III-V,43.7,
+2022,Karnataka,Mysore,Can Read Std II Level Text,Std III-V,24.0,
+2024,Karnataka,Mysore,Can Read Std II Level Text,Std III-V,38.6,
+2018,Karnataka,Mysore,Can Read Std II Level Text,Std VI-VIII,70.3,
+2022,Karnataka,Mysore,Can Read Std II Level Text,Std VI-VIII,62.1,
+2024,Karnataka,Mysore,Can Read Std II Level Text,Std VI-VIII,66.2,
+2018,Karnataka,Mysore,Enrolled in Govt School,All (6-14 yrs),63.7,
+2022,Karnataka,Mysore,Enrolled in Govt School,All (6-14 yrs),70.7,
+2024,Karnataka,Mysore,Enrolled in Govt School,All (6-14 yrs),62.2,
+2018,Karnataka,Mysore,Not Enrolled in School,All (6-14 yrs),0.3,
+2022,Karnataka,Mysore,Not Enrolled in School,All (6-14 yrs),0.2,
+2024,Karnataka,Mysore,Not Enrolled in School,All (6-14 yrs),0.2,
+2018,Kerala,Central Kerala,Can Do At Least Subtraction,Std III-V,60.6,
+2022,Kerala,Central Kerala,Can Do At Least Subtraction,Std III-V,47.2,
+2024,Kerala,Central Kerala,Can Do At Least Subtraction,Std III-V,47.7,
+2018,Kerala,Central Kerala,Can Do Division,Std VI-VIII,47.8,
+2022,Kerala,Central Kerala,Can Do Division,Std VI-VIII,35.5,
+2024,Kerala,Central Kerala,Can Do Division,Std VI-VIII,38.1,
+2018,Kerala,Central Kerala,Can Read Std II Level Text,Std III-V,70.1,
+2022,Kerala,Central Kerala,Can Read Std II Level Text,Std III-V,49.8,
+2024,Kerala,Central Kerala,Can Read Std II Level Text,Std III-V,53.3,
+2018,Kerala,Central Kerala,Can Read Std II Level Text,Std VI-VIII,86.4,
+2022,Kerala,Central Kerala,Can Read Std II Level Text,Std VI-VIII,79.4,
+2024,Kerala,Central Kerala,Can Read Std II Level Text,Std VI-VIII,75.6,
+2018,Kerala,Central Kerala,Enrolled in Govt School,All (6-14 yrs),42.4,
+2022,Kerala,Central Kerala,Enrolled in Govt School,All (6-14 yrs),63.2,
+2024,Kerala,Central Kerala,Enrolled in Govt School,All (6-14 yrs),38.7,
+2018,Kerala,Central Kerala,Not Enrolled in School,All (6-14 yrs),0.2,
+2022,Kerala,Central Kerala,Not Enrolled in School,All (6-14 yrs),0.0,
+2024,Kerala,Central Kerala,Not Enrolled in School,All (6-14 yrs),0.1,
+2018,Kerala,Kerala (State Total),Can Do At Least Subtraction,Std III-V,63.9,
+2022,Kerala,Kerala (State Total),Can Do At Least Subtraction,Std III-V,65.0,
+2024,Kerala,Kerala (State Total),Can Do At Least Subtraction,Std III-V,74.2,
+2018,Kerala,Kerala (State Total),Can Do Division,Std VI-VIII,68.1,
+2022,Kerala,Kerala (State Total),Can Do Division,Std VI-VIII,72.3,
+2024,Kerala,Kerala (State Total),Can Do Division,Std VI-VIII,76.4,
+2018,Kerala,Kerala (State Total),Can Read Std II Level Text,Std III-V,66.6,
+2022,Kerala,Kerala (State Total),Can Read Std II Level Text,Std III-V,66.2,
+2024,Kerala,Kerala (State Total),Can Read Std II Level Text,Std III-V,73.4,
+2018,Kerala,Kerala (State Total),Can Read Std II Level Text,Std VI-VIII,88.3,
+2022,Kerala,Kerala (State Total),Can Read Std II Level Text,Std VI-VIII,88.9,
+2024,Kerala,Kerala (State Total),Can Read Std II Level Text,Std VI-VIII,90.7,
+2018,Kerala,Kerala (State Total),Enrolled in Govt School,All (6-14 yrs),27.6,
+2022,Kerala,Kerala (State Total),Enrolled in Govt School,All (6-14 yrs),35.6,
+2024,Kerala,Kerala (State Total),Enrolled in Govt School,All (6-14 yrs),27.4,
+2018,Kerala,Kerala (State Total),Not Enrolled in School,All (6-14 yrs),0.1,
+2022,Kerala,Kerala (State Total),Not Enrolled in School,All (6-14 yrs),0.2,
+2024,Kerala,Kerala (State Total),Not Enrolled in School,All (6-14 yrs),0.1,
+2018,Kerala,North Kerala,Can Do At Least Subtraction,Std III-V,52.9,
+2022,Kerala,North Kerala,Can Do At Least Subtraction,Std III-V,49.6,
+2024,Kerala,North Kerala,Can Do At Least Subtraction,Std III-V,44.5,
+2018,Kerala,North Kerala,Can Do Division,Std VI-VIII,45.2,
+2022,Kerala,North Kerala,Can Do Division,Std VI-VIII,32.1,
+2024,Kerala,North Kerala,Can Do Division,Std VI-VIII,27.1,
+2018,Kerala,North Kerala,Can Read Std II Level Text,Std III-V,64.7,
+2022,Kerala,North Kerala,Can Read Std II Level Text,Std III-V,58.4,
+2024,Kerala,North Kerala,Can Read Std II Level Text,Std III-V,60.0,
+2018,Kerala,North Kerala,Can Read Std II Level Text,Std VI-VIII,87.4,
+2022,Kerala,North Kerala,Can Read Std II Level Text,Std VI-VIII,84.1,
+2024,Kerala,North Kerala,Can Read Std II Level Text,Std VI-VIII,77.4,
+2018,Kerala,North Kerala,Enrolled in Govt School,All (6-14 yrs),58.2,
+2022,Kerala,North Kerala,Enrolled in Govt School,All (6-14 yrs),69.8,
+2024,Kerala,North Kerala,Enrolled in Govt School,All (6-14 yrs),53.3,
+2018,Kerala,North Kerala,Not Enrolled in School,All (6-14 yrs),0.1,
+2022,Kerala,North Kerala,Not Enrolled in School,All (6-14 yrs),0.1,
+2024,Kerala,North Kerala,Not Enrolled in School,All (6-14 yrs),0.1,
+2018,Kerala,South Kerala,Can Do At Least Subtraction,Std III-V,66.7,
+2022,Kerala,South Kerala,Can Do At Least Subtraction,Std III-V,51.7,
+2024,Kerala,South Kerala,Can Do At Least Subtraction,Std III-V,50.7,
+2018,Kerala,South Kerala,Can Do Division,Std VI-VIII,58.7,
+2022,Kerala,South Kerala,Can Do Division,Std VI-VIII,43.9,
+2024,Kerala,South Kerala,Can Do Division,Std VI-VIII,44.8,
+2018,Kerala,South Kerala,Can Read Std II Level Text,Std III-V,67.1,
+2022,Kerala,South Kerala,Can Read Std II Level Text,Std III-V,52.3,
+2024,Kerala,South Kerala,Can Read Std II Level Text,Std III-V,56.7,
+2018,Kerala,South Kerala,Can Read Std II Level Text,Std VI-VIII,84.4,
+2022,Kerala,South Kerala,Can Read Std II Level Text,Std VI-VIII,76.4,
+2024,Kerala,South Kerala,Can Read Std II Level Text,Std VI-VIII,80.1,
+2018,Kerala,South Kerala,Enrolled in Govt School,All (6-14 yrs),43.1,
+2022,Kerala,South Kerala,Enrolled in Govt School,All (6-14 yrs),60.2,
+2024,Kerala,South Kerala,Enrolled in Govt School,All (6-14 yrs),41.0,
+2018,Kerala,South Kerala,Not Enrolled in School,All (6-14 yrs),0.0,
+2022,Kerala,South Kerala,Not Enrolled in School,All (6-14 yrs),0.1,
+2024,Kerala,South Kerala,Not Enrolled in School,All (6-14 yrs),0.0,
+2018,Madhya Pradesh,Bhopal,Can Do At Least Subtraction,Std III-V,26.8,
+2022,Madhya Pradesh,Bhopal,Can Do At Least Subtraction,Std III-V,29.1,
+2024,Madhya Pradesh,Bhopal,Can Do At Least Subtraction,Std III-V,27.5,
+2018,Madhya Pradesh,Bhopal,Can Do Division,Std VI-VIII,27.6,
+2022,Madhya Pradesh,Bhopal,Can Do Division,Std VI-VIII,30.5,
+2024,Madhya Pradesh,Bhopal,Can Do Division,Std VI-VIII,29.2,
+2018,Madhya Pradesh,Bhopal,Can Read Std II Level Text,Std III-V,29.2,
+2022,Madhya Pradesh,Bhopal,Can Read Std II Level Text,Std III-V,22.4,
+2024,Madhya Pradesh,Bhopal,Can Read Std II Level Text,Std III-V,28.7,
+2018,Madhya Pradesh,Bhopal,Can Read Std II Level Text,Std VI-VIII,57.6,
+2022,Madhya Pradesh,Bhopal,Can Read Std II Level Text,Std VI-VIII,51.3,
+2024,Madhya Pradesh,Bhopal,Can Read Std II Level Text,Std VI-VIII,58.2,
+2018,Madhya Pradesh,Bhopal,Enrolled in Govt School,All (6-14 yrs),60.6,
+2022,Madhya Pradesh,Bhopal,Enrolled in Govt School,All (6-14 yrs),62.2,
+2024,Madhya Pradesh,Bhopal,Enrolled in Govt School,All (6-14 yrs),57.3,
+2018,Madhya Pradesh,Bhopal,Not Enrolled in School,All (6-14 yrs),3.3,
+2022,Madhya Pradesh,Bhopal,Not Enrolled in School,All (6-14 yrs),1.5,
+2024,Madhya Pradesh,Bhopal,Not Enrolled in School,All (6-14 yrs),2.2,
+2018,Madhya Pradesh,Chambal,Can Do At Least Subtraction,Std III-V,33.7,
+2022,Madhya Pradesh,Chambal,Can Do At Least Subtraction,Std III-V,40.0,
+2024,Madhya Pradesh,Chambal,Can Do At Least Subtraction,Std III-V,35.6,
+2018,Madhya Pradesh,Chambal,Can Do Division,Std VI-VIII,44.0,
+2022,Madhya Pradesh,Chambal,Can Do Division,Std VI-VIII,45.8,
+2024,Madhya Pradesh,Chambal,Can Do Division,Std VI-VIII,46.1,
+2018,Madhya Pradesh,Chambal,Can Read Std II Level Text,Std III-V,36.1,
+2022,Madhya Pradesh,Chambal,Can Read Std II Level Text,Std III-V,30.1,
+2024,Madhya Pradesh,Chambal,Can Read Std II Level Text,Std III-V,31.4,
+2018,Madhya Pradesh,Chambal,Can Read Std II Level Text,Std VI-VIII,60.8,
+2022,Madhya Pradesh,Chambal,Can Read Std II Level Text,Std VI-VIII,56.2,
+2024,Madhya Pradesh,Chambal,Can Read Std II Level Text,Std VI-VIII,58.9,
+2018,Madhya Pradesh,Chambal,Enrolled in Govt School,All (6-14 yrs),69.7,
+2022,Madhya Pradesh,Chambal,Enrolled in Govt School,All (6-14 yrs),76.1,
+2024,Madhya Pradesh,Chambal,Enrolled in Govt School,All (6-14 yrs),72.1,
+2018,Madhya Pradesh,Chambal,Not Enrolled in School,All (6-14 yrs),3.7,
+2022,Madhya Pradesh,Chambal,Not Enrolled in School,All (6-14 yrs),2.4,
+2024,Madhya Pradesh,Chambal,Not Enrolled in School,All (6-14 yrs),2.6,
+2018,Madhya Pradesh,Gwalior,Can Do At Least Subtraction,Std III-V,24.1,
+2022,Madhya Pradesh,Gwalior,Can Do At Least Subtraction,Std III-V,28.1,
+2024,Madhya Pradesh,Gwalior,Can Do At Least Subtraction,Std III-V,30.3,
+2018,Madhya Pradesh,Gwalior,Can Do Division,Std VI-VIII,30.7,
+2022,Madhya Pradesh,Gwalior,Can Do Division,Std VI-VIII,36.2,
+2024,Madhya Pradesh,Gwalior,Can Do Division,Std VI-VIII,35.6,
+2018,Madhya Pradesh,Gwalior,Can Read Std II Level Text,Std III-V,25.3,
+2022,Madhya Pradesh,Gwalior,Can Read Std II Level Text,Std III-V,21.0,
+2024,Madhya Pradesh,Gwalior,Can Read Std II Level Text,Std III-V,26.1,
+2018,Madhya Pradesh,Gwalior,Can Read Std II Level Text,Std VI-VIII,47.6,
+2022,Madhya Pradesh,Gwalior,Can Read Std II Level Text,Std VI-VIII,49.0,
+2024,Madhya Pradesh,Gwalior,Can Read Std II Level Text,Std VI-VIII,52.1,
+2018,Madhya Pradesh,Gwalior,Enrolled in Govt School,All (6-14 yrs),78.4,
+2022,Madhya Pradesh,Gwalior,Enrolled in Govt School,All (6-14 yrs),76.5,
+2024,Madhya Pradesh,Gwalior,Enrolled in Govt School,All (6-14 yrs),71.0,
+2018,Madhya Pradesh,Gwalior,Not Enrolled in School,All (6-14 yrs),4.0,
+2022,Madhya Pradesh,Gwalior,Not Enrolled in School,All (6-14 yrs),4.1,
+2024,Madhya Pradesh,Gwalior,Not Enrolled in School,All (6-14 yrs),4.6,
+2018,Madhya Pradesh,Indore,Can Do At Least Subtraction,Std III-V,20.4,
+2022,Madhya Pradesh,Indore,Can Do At Least Subtraction,Std III-V,14.9,
+2024,Madhya Pradesh,Indore,Can Do At Least Subtraction,Std III-V,22.4,
+2018,Madhya Pradesh,Indore,Can Do Division,Std VI-VIII,22.8,
+2022,Madhya Pradesh,Indore,Can Do Division,Std VI-VIII,21.3,
+2024,Madhya Pradesh,Indore,Can Do Division,Std VI-VIII,23.1,
+2018,Madhya Pradesh,Indore,Can Read Std II Level Text,Std III-V,26.4,
+2022,Madhya Pradesh,Indore,Can Read Std II Level Text,Std III-V,19.9,
+2024,Madhya Pradesh,Indore,Can Read Std II Level Text,Std III-V,27.6,
+2018,Madhya Pradesh,Indore,Can Read Std II Level Text,Std VI-VIII,59.8,
+2022,Madhya Pradesh,Indore,Can Read Std II Level Text,Std VI-VIII,52.6,
+2024,Madhya Pradesh,Indore,Can Read Std II Level Text,Std VI-VIII,60.2,
+2018,Madhya Pradesh,Indore,Enrolled in Govt School,All (6-14 yrs),62.0,
+2022,Madhya Pradesh,Indore,Enrolled in Govt School,All (6-14 yrs),65.5,
+2024,Madhya Pradesh,Indore,Enrolled in Govt School,All (6-14 yrs),65.1,
+2018,Madhya Pradesh,Indore,Not Enrolled in School,All (6-14 yrs),12.0,
+2022,Madhya Pradesh,Indore,Not Enrolled in School,All (6-14 yrs),6.6,
+2024,Madhya Pradesh,Indore,Not Enrolled in School,All (6-14 yrs),5.7,
+2018,Madhya Pradesh,Jabalpur,Can Do At Least Subtraction,Std III-V,25.5,
+2022,Madhya Pradesh,Jabalpur,Can Do At Least Subtraction,Std III-V,26.2,
+2024,Madhya Pradesh,Jabalpur,Can Do At Least Subtraction,Std III-V,32.4,
+2018,Madhya Pradesh,Jabalpur,Can Do Division,Std VI-VIII,28.0,
+2022,Madhya Pradesh,Jabalpur,Can Do Division,Std VI-VIII,31.8,
+2024,Madhya Pradesh,Jabalpur,Can Do Division,Std VI-VIII,33.4,
+2018,Madhya Pradesh,Jabalpur,Can Read Std II Level Text,Std III-V,28.6,
+2022,Madhya Pradesh,Jabalpur,Can Read Std II Level Text,Std III-V,23.8,
+2024,Madhya Pradesh,Jabalpur,Can Read Std II Level Text,Std III-V,37.0,
+2018,Madhya Pradesh,Jabalpur,Can Read Std II Level Text,Std VI-VIII,53.6,
+2022,Madhya Pradesh,Jabalpur,Can Read Std II Level Text,Std VI-VIII,62.7,
+2024,Madhya Pradesh,Jabalpur,Can Read Std II Level Text,Std VI-VIII,63.4,
+2018,Madhya Pradesh,Jabalpur,Enrolled in Govt School,All (6-14 yrs),78.8,
+2022,Madhya Pradesh,Jabalpur,Enrolled in Govt School,All (6-14 yrs),76.2,
+2024,Madhya Pradesh,Jabalpur,Enrolled in Govt School,All (6-14 yrs),74.6,
+2018,Madhya Pradesh,Jabalpur,Not Enrolled in School,All (6-14 yrs),1.9,
+2022,Madhya Pradesh,Jabalpur,Not Enrolled in School,All (6-14 yrs),1.4,
+2024,Madhya Pradesh,Jabalpur,Not Enrolled in School,All (6-14 yrs),1.1,
+2018,Madhya Pradesh,Madhya Pradesh (State Total),Can Do At Least Subtraction,Std III-V,27.8,
+2022,Madhya Pradesh,Madhya Pradesh (State Total),Can Do At Least Subtraction,Std III-V,37.5,
+2024,Madhya Pradesh,Madhya Pradesh (State Total),Can Do At Least Subtraction,Std III-V,51.5,
+2018,Madhya Pradesh,Madhya Pradesh (State Total),Can Do Division,Std VI-VIII,30.0,
+2022,Madhya Pradesh,Madhya Pradesh (State Total),Can Do Division,Std VI-VIII,40.8,
+2024,Madhya Pradesh,Madhya Pradesh (State Total),Can Do Division,Std VI-VIII,49.3,
+2018,Madhya Pradesh,Madhya Pradesh (State Total),Can Read Std II Level Text,Std III-V,30.1,
+2022,Madhya Pradesh,Madhya Pradesh (State Total),Can Read Std II Level Text,Std III-V,36.0,
+2024,Madhya Pradesh,Madhya Pradesh (State Total),Can Read Std II Level Text,Std III-V,44.3,
+2018,Madhya Pradesh,Madhya Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,57.7,
+2022,Madhya Pradesh,Madhya Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,65.7,
+2024,Madhya Pradesh,Madhya Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,69.7,
+2018,Madhya Pradesh,Madhya Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),77.4,
+2022,Madhya Pradesh,Madhya Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),82.1,
+2024,Madhya Pradesh,Madhya Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),76.0,
+2018,Madhya Pradesh,Madhya Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),6.2,
+2022,Madhya Pradesh,Madhya Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),3.5,
+2024,Madhya Pradesh,Madhya Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),4.0,
+2018,Madhya Pradesh,Narmadapuram,Can Do At Least Subtraction,Std III-V,37.0,
+2022,Madhya Pradesh,Narmadapuram,Can Do At Least Subtraction,Std III-V,30.9,
+2024,Madhya Pradesh,Narmadapuram,Can Do At Least Subtraction,Std III-V,35.3,
+2018,Madhya Pradesh,Narmadapuram,Can Do Division,Std VI-VIII,42.2,
+2022,Madhya Pradesh,Narmadapuram,Can Do Division,Std VI-VIII,38.7,
+2024,Madhya Pradesh,Narmadapuram,Can Do Division,Std VI-VIII,31.4,
+2018,Madhya Pradesh,Narmadapuram,Can Read Std II Level Text,Std III-V,41.0,
+2022,Madhya Pradesh,Narmadapuram,Can Read Std II Level Text,Std III-V,30.9,
+2024,Madhya Pradesh,Narmadapuram,Can Read Std II Level Text,Std III-V,40.7,
+2018,Madhya Pradesh,Narmadapuram,Can Read Std II Level Text,Std VI-VIII,70.6,
+2022,Madhya Pradesh,Narmadapuram,Can Read Std II Level Text,Std VI-VIII,61.8,
+2024,Madhya Pradesh,Narmadapuram,Can Read Std II Level Text,Std VI-VIII,63.3,
+2018,Madhya Pradesh,Narmadapuram,Enrolled in Govt School,All (6-14 yrs),73.5,
+2022,Madhya Pradesh,Narmadapuram,Enrolled in Govt School,All (6-14 yrs),71.9,
+2024,Madhya Pradesh,Narmadapuram,Enrolled in Govt School,All (6-14 yrs),71.6,
+2018,Madhya Pradesh,Narmadapuram,Not Enrolled in School,All (6-14 yrs),3.0,
+2022,Madhya Pradesh,Narmadapuram,Not Enrolled in School,All (6-14 yrs),1.5,
+2024,Madhya Pradesh,Narmadapuram,Not Enrolled in School,All (6-14 yrs),0.8,
+2018,Madhya Pradesh,Rewa,Can Do At Least Subtraction,Std III-V,28.7,
+2022,Madhya Pradesh,Rewa,Can Do At Least Subtraction,Std III-V,28.8,
+2024,Madhya Pradesh,Rewa,Can Do At Least Subtraction,Std III-V,29.8,
+2018,Madhya Pradesh,Rewa,Can Do Division,Std VI-VIII,34.1,
+2022,Madhya Pradesh,Rewa,Can Do Division,Std VI-VIII,35.4,
+2024,Madhya Pradesh,Rewa,Can Do Division,Std VI-VIII,30.5,
+2018,Madhya Pradesh,Rewa,Can Read Std II Level Text,Std III-V,32.1,
+2022,Madhya Pradesh,Rewa,Can Read Std II Level Text,Std III-V,24.7,
+2024,Madhya Pradesh,Rewa,Can Read Std II Level Text,Std III-V,32.5,
+2018,Madhya Pradesh,Rewa,Can Read Std II Level Text,Std VI-VIII,56.7,
+2022,Madhya Pradesh,Rewa,Can Read Std II Level Text,Std VI-VIII,51.9,
+2024,Madhya Pradesh,Rewa,Can Read Std II Level Text,Std VI-VIII,56.3,
+2018,Madhya Pradesh,Rewa,Enrolled in Govt School,All (6-14 yrs),65.2,
+2022,Madhya Pradesh,Rewa,Enrolled in Govt School,All (6-14 yrs),68.5,
+2024,Madhya Pradesh,Rewa,Enrolled in Govt School,All (6-14 yrs),62.7,
+2018,Madhya Pradesh,Rewa,Not Enrolled in School,All (6-14 yrs),2.4,
+2022,Madhya Pradesh,Rewa,Not Enrolled in School,All (6-14 yrs),2.1,
+2024,Madhya Pradesh,Rewa,Not Enrolled in School,All (6-14 yrs),1.8,
+2018,Madhya Pradesh,Sagar,Can Do At Least Subtraction,Std III-V,23.5,
+2022,Madhya Pradesh,Sagar,Can Do At Least Subtraction,Std III-V,25.9,
+2024,Madhya Pradesh,Sagar,Can Do At Least Subtraction,Std III-V,29.1,
+2018,Madhya Pradesh,Sagar,Can Do Division,Std VI-VIII,35.4,
+2022,Madhya Pradesh,Sagar,Can Do Division,Std VI-VIII,40.7,
+2024,Madhya Pradesh,Sagar,Can Do Division,Std VI-VIII,36.1,
+2018,Madhya Pradesh,Sagar,Can Read Std II Level Text,Std III-V,26.5,
+2022,Madhya Pradesh,Sagar,Can Read Std II Level Text,Std III-V,21.7,
+2024,Madhya Pradesh,Sagar,Can Read Std II Level Text,Std III-V,26.4,
+2018,Madhya Pradesh,Sagar,Can Read Std II Level Text,Std VI-VIII,57.8,
+2022,Madhya Pradesh,Sagar,Can Read Std II Level Text,Std VI-VIII,57.5,
+2024,Madhya Pradesh,Sagar,Can Read Std II Level Text,Std VI-VIII,53.2,
+2018,Madhya Pradesh,Sagar,Enrolled in Govt School,All (6-14 yrs),78.5,
+2022,Madhya Pradesh,Sagar,Enrolled in Govt School,All (6-14 yrs),79.1,
+2024,Madhya Pradesh,Sagar,Enrolled in Govt School,All (6-14 yrs),77.3,
+2018,Madhya Pradesh,Sagar,Not Enrolled in School,All (6-14 yrs),3.7,
+2022,Madhya Pradesh,Sagar,Not Enrolled in School,All (6-14 yrs),1.7,
+2024,Madhya Pradesh,Sagar,Not Enrolled in School,All (6-14 yrs),1.7,
+2018,Madhya Pradesh,Shahdol,Can Do At Least Subtraction,Std III-V,23.5,
+2022,Madhya Pradesh,Shahdol,Can Do At Least Subtraction,Std III-V,20.2,
+2024,Madhya Pradesh,Shahdol,Can Do At Least Subtraction,Std III-V,30.1,
+2018,Madhya Pradesh,Shahdol,Can Do Division,Std VI-VIII,26.4,
+2022,Madhya Pradesh,Shahdol,Can Do Division,Std VI-VIII,32.1,
+2024,Madhya Pradesh,Shahdol,Can Do Division,Std VI-VIII,32.7,
+2018,Madhya Pradesh,Shahdol,Can Read Std II Level Text,Std III-V,25.6,
+2022,Madhya Pradesh,Shahdol,Can Read Std II Level Text,Std III-V,19.2,
+2024,Madhya Pradesh,Shahdol,Can Read Std II Level Text,Std III-V,30.2,
+2018,Madhya Pradesh,Shahdol,Can Read Std II Level Text,Std VI-VIII,54.4,
+2022,Madhya Pradesh,Shahdol,Can Read Std II Level Text,Std VI-VIII,53.9,
+2024,Madhya Pradesh,Shahdol,Can Read Std II Level Text,Std VI-VIII,58.2,
+2018,Madhya Pradesh,Shahdol,Enrolled in Govt School,All (6-14 yrs),82.3,
+2022,Madhya Pradesh,Shahdol,Enrolled in Govt School,All (6-14 yrs),82.7,
+2024,Madhya Pradesh,Shahdol,Enrolled in Govt School,All (6-14 yrs),70.2,
+2018,Madhya Pradesh,Shahdol,Not Enrolled in School,All (6-14 yrs),2.0,
+2022,Madhya Pradesh,Shahdol,Not Enrolled in School,All (6-14 yrs),0.9,
+2024,Madhya Pradesh,Shahdol,Not Enrolled in School,All (6-14 yrs),2.0,
+2018,Madhya Pradesh,Ujjain,Can Do At Least Subtraction,Std III-V,30.8,
+2022,Madhya Pradesh,Ujjain,Can Do At Least Subtraction,Std III-V,30.9,
+2024,Madhya Pradesh,Ujjain,Can Do At Least Subtraction,Std III-V,32.2,
+2018,Madhya Pradesh,Ujjain,Can Do Division,Std VI-VIII,38.9,
+2022,Madhya Pradesh,Ujjain,Can Do Division,Std VI-VIII,34.7,
+2024,Madhya Pradesh,Ujjain,Can Do Division,Std VI-VIII,30.0,
+2018,Madhya Pradesh,Ujjain,Can Read Std II Level Text,Std III-V,41.6,
+2022,Madhya Pradesh,Ujjain,Can Read Std II Level Text,Std III-V,31.3,
+2024,Madhya Pradesh,Ujjain,Can Read Std II Level Text,Std III-V,38.3,
+2018,Madhya Pradesh,Ujjain,Can Read Std II Level Text,Std VI-VIII,76.0,
+2022,Madhya Pradesh,Ujjain,Can Read Std II Level Text,Std VI-VIII,63.4,
+2024,Madhya Pradesh,Ujjain,Can Read Std II Level Text,Std VI-VIII,69.5,
+2018,Madhya Pradesh,Ujjain,Enrolled in Govt School,All (6-14 yrs),55.0,
+2022,Madhya Pradesh,Ujjain,Enrolled in Govt School,All (6-14 yrs),51.8,
+2024,Madhya Pradesh,Ujjain,Enrolled in Govt School,All (6-14 yrs),49.6,
+2018,Madhya Pradesh,Ujjain,Not Enrolled in School,All (6-14 yrs),2.2,
+2022,Madhya Pradesh,Ujjain,Not Enrolled in School,All (6-14 yrs),1.3,
+2024,Madhya Pradesh,Ujjain,Not Enrolled in School,All (6-14 yrs),1.2,
+2018,Maharashtra,Amravati,Can Do At Least Subtraction,Std III-V,40.2,
+2022,Maharashtra,Amravati,Can Do At Least Subtraction,Std III-V,27.1,
+2024,Maharashtra,Amravati,Can Do At Least Subtraction,Std III-V,34.4,
+2018,Maharashtra,Amravati,Can Do Division,Std VI-VIII,36.1,
+2022,Maharashtra,Amravati,Can Do Division,Std VI-VIII,25.8,
+2024,Maharashtra,Amravati,Can Do Division,Std VI-VIII,27.6,
+2018,Maharashtra,Amravati,Can Read Std II Level Text,Std III-V,44.1,
+2022,Maharashtra,Amravati,Can Read Std II Level Text,Std III-V,27.5,
+2024,Maharashtra,Amravati,Can Read Std II Level Text,Std III-V,37.9,
+2018,Maharashtra,Amravati,Can Read Std II Level Text,Std VI-VIII,72.6,
+2022,Maharashtra,Amravati,Can Read Std II Level Text,Std VI-VIII,58.4,
+2024,Maharashtra,Amravati,Can Read Std II Level Text,Std VI-VIII,56.1,
+2018,Maharashtra,Amravati,Enrolled in Govt School,All (6-14 yrs),67.3,
+2022,Maharashtra,Amravati,Enrolled in Govt School,All (6-14 yrs),67.8,
+2024,Maharashtra,Amravati,Enrolled in Govt School,All (6-14 yrs),60.9,
+2018,Maharashtra,Amravati,Not Enrolled in School,All (6-14 yrs),0.4,
+2022,Maharashtra,Amravati,Not Enrolled in School,All (6-14 yrs),0.0,
+2024,Maharashtra,Amravati,Not Enrolled in School,All (6-14 yrs),0.1,
+2018,Maharashtra,Aurangabad,Can Do At Least Subtraction,Std III-V,41.3,
+2022,Maharashtra,Aurangabad,Can Do At Least Subtraction,Std III-V,35.0,
+2024,Maharashtra,Aurangabad,Can Do At Least Subtraction,Std III-V,46.2,
+2018,Maharashtra,Aurangabad,Can Do Division,Std VI-VIII,34.9,
+2022,Maharashtra,Aurangabad,Can Do Division,Std VI-VIII,33.5,
+2024,Maharashtra,Aurangabad,Can Do Division,Std VI-VIII,38.8,
+2018,Maharashtra,Aurangabad,Can Read Std II Level Text,Std III-V,48.7,
+2022,Maharashtra,Aurangabad,Can Read Std II Level Text,Std III-V,41.5,
+2024,Maharashtra,Aurangabad,Can Read Std II Level Text,Std III-V,49.3,
+2018,Maharashtra,Aurangabad,Can Read Std II Level Text,Std VI-VIII,73.9,
+2022,Maharashtra,Aurangabad,Can Read Std II Level Text,Std VI-VIII,70.4,
+2024,Maharashtra,Aurangabad,Can Read Std II Level Text,Std VI-VIII,72.2,
+2018,Maharashtra,Aurangabad,Enrolled in Govt School,All (6-14 yrs),66.9,
+2022,Maharashtra,Aurangabad,Enrolled in Govt School,All (6-14 yrs),70.1,
+2024,Maharashtra,Aurangabad,Enrolled in Govt School,All (6-14 yrs),63.1,
+2018,Maharashtra,Aurangabad,Not Enrolled in School,All (6-14 yrs),0.5,
+2022,Maharashtra,Aurangabad,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,Maharashtra,Aurangabad,Not Enrolled in School,All (6-14 yrs),0.2,
+2018,Maharashtra,Konkan,Can Do At Least Subtraction,Std III-V,52.8,
+2022,Maharashtra,Konkan,Can Do At Least Subtraction,Std III-V,31.4,
+2024,Maharashtra,Konkan,Can Do At Least Subtraction,Std III-V,51.6,
+2018,Maharashtra,Konkan,Can Do Division,Std VI-VIII,47.4,
+2022,Maharashtra,Konkan,Can Do Division,Std VI-VIII,30.6,
+2024,Maharashtra,Konkan,Can Do Division,Std VI-VIII,42.2,
+2018,Maharashtra,Konkan,Can Read Std II Level Text,Std III-V,60.8,
+2022,Maharashtra,Konkan,Can Read Std II Level Text,Std III-V,42.5,
+2024,Maharashtra,Konkan,Can Read Std II Level Text,Std III-V,53.5,
+2018,Maharashtra,Konkan,Can Read Std II Level Text,Std VI-VIII,81.7,
+2022,Maharashtra,Konkan,Can Read Std II Level Text,Std VI-VIII,73.2,
+2024,Maharashtra,Konkan,Can Read Std II Level Text,Std VI-VIII,78.7,
+2018,Maharashtra,Konkan,Enrolled in Govt School,All (6-14 yrs),70.4,
+2022,Maharashtra,Konkan,Enrolled in Govt School,All (6-14 yrs),77.6,
+2024,Maharashtra,Konkan,Enrolled in Govt School,All (6-14 yrs),69.6,
+2018,Maharashtra,Konkan,Not Enrolled in School,All (6-14 yrs),0.6,
+2022,Maharashtra,Konkan,Not Enrolled in School,All (6-14 yrs),0.4,
+2024,Maharashtra,Konkan,Not Enrolled in School,All (6-14 yrs),0.7,
+2018,Maharashtra,Maharashtra (State Total),Can Do At Least Subtraction,Std III-V,47.7,
+2022,Maharashtra,Maharashtra (State Total),Can Do At Least Subtraction,Std III-V,54.8,
+2024,Maharashtra,Maharashtra (State Total),Can Do At Least Subtraction,Std III-V,63.6,
+2018,Maharashtra,Maharashtra (State Total),Can Do Division,Std VI-VIII,48.5,
+2022,Maharashtra,Maharashtra (State Total),Can Do Division,Std VI-VIII,57.8,
+2024,Maharashtra,Maharashtra (State Total),Can Do Division,Std VI-VIII,63.7,
+2018,Maharashtra,Maharashtra (State Total),Can Read Std II Level Text,Std III-V,46.7,
+2022,Maharashtra,Maharashtra (State Total),Can Read Std II Level Text,Std III-V,49.2,
+2024,Maharashtra,Maharashtra (State Total),Can Read Std II Level Text,Std III-V,55.6,
+2018,Maharashtra,Maharashtra (State Total),Can Read Std II Level Text,Std VI-VIII,70.7,
+2022,Maharashtra,Maharashtra (State Total),Can Read Std II Level Text,Std VI-VIII,75.3,
+2024,Maharashtra,Maharashtra (State Total),Can Read Std II Level Text,Std VI-VIII,76.5,
+2018,Maharashtra,Maharashtra (State Total),Enrolled in Govt School,All (6-14 yrs),64.3,
+2022,Maharashtra,Maharashtra (State Total),Enrolled in Govt School,All (6-14 yrs),66.0,
+2024,Maharashtra,Maharashtra (State Total),Enrolled in Govt School,All (6-14 yrs),60.2,
+2018,Maharashtra,Maharashtra (State Total),Not Enrolled in School,All (6-14 yrs),0.6,
+2022,Maharashtra,Maharashtra (State Total),Not Enrolled in School,All (6-14 yrs),0.8,
+2024,Maharashtra,Maharashtra (State Total),Not Enrolled in School,All (6-14 yrs),0.6,
+2018,Maharashtra,Nagpur,Can Do At Least Subtraction,Std III-V,48.6,
+2022,Maharashtra,Nagpur,Can Do At Least Subtraction,Std III-V,36.8,
+2024,Maharashtra,Nagpur,Can Do At Least Subtraction,Std III-V,47.6,
+2018,Maharashtra,Nagpur,Can Do Division,Std VI-VIII,43.9,
+2022,Maharashtra,Nagpur,Can Do Division,Std VI-VIII,37.7,
+2024,Maharashtra,Nagpur,Can Do Division,Std VI-VIII,39.2,
+2018,Maharashtra,Nagpur,Can Read Std II Level Text,Std III-V,53.8,
+2022,Maharashtra,Nagpur,Can Read Std II Level Text,Std III-V,39.4,
+2024,Maharashtra,Nagpur,Can Read Std II Level Text,Std III-V,44.9,
+2018,Maharashtra,Nagpur,Can Read Std II Level Text,Std VI-VIII,75.2,
+2022,Maharashtra,Nagpur,Can Read Std II Level Text,Std VI-VIII,70.2,
+2024,Maharashtra,Nagpur,Can Read Std II Level Text,Std VI-VIII,67.2,
+2018,Maharashtra,Nagpur,Enrolled in Govt School,All (6-14 yrs),58.4,
+2022,Maharashtra,Nagpur,Enrolled in Govt School,All (6-14 yrs),72.3,
+2024,Maharashtra,Nagpur,Enrolled in Govt School,All (6-14 yrs),66.4,
+2018,Maharashtra,Nagpur,Not Enrolled in School,All (6-14 yrs),0.4,
+2022,Maharashtra,Nagpur,Not Enrolled in School,All (6-14 yrs),0.0,
+2024,Maharashtra,Nagpur,Not Enrolled in School,All (6-14 yrs),0.0,
+2018,Maharashtra,Nashik,Can Do At Least Subtraction,Std III-V,36.6,
+2022,Maharashtra,Nashik,Can Do At Least Subtraction,Std III-V,26.2,
+2024,Maharashtra,Nashik,Can Do At Least Subtraction,Std III-V,35.9,
+2018,Maharashtra,Nashik,Can Do Division,Std VI-VIII,27.2,
+2022,Maharashtra,Nashik,Can Do Division,Std VI-VIII,18.0,
+2024,Maharashtra,Nashik,Can Do Division,Std VI-VIII,22.9,
+2018,Maharashtra,Nashik,Can Read Std II Level Text,Std III-V,54.0,
+2022,Maharashtra,Nashik,Can Read Std II Level Text,Std III-V,36.2,
+2024,Maharashtra,Nashik,Can Read Std II Level Text,Std III-V,44.0,
+2018,Maharashtra,Nashik,Can Read Std II Level Text,Std VI-VIII,75.0,
+2022,Maharashtra,Nashik,Can Read Std II Level Text,Std VI-VIII,64.9,
+2024,Maharashtra,Nashik,Can Read Std II Level Text,Std VI-VIII,59.6,
+2018,Maharashtra,Nashik,Enrolled in Govt School,All (6-14 yrs),53.6,
+2022,Maharashtra,Nashik,Enrolled in Govt School,All (6-14 yrs),57.1,
+2024,Maharashtra,Nashik,Enrolled in Govt School,All (6-14 yrs),53.7,
+2018,Maharashtra,Nashik,Not Enrolled in School,All (6-14 yrs),2.0,
+2022,Maharashtra,Nashik,Not Enrolled in School,All (6-14 yrs),1.2,
+2024,Maharashtra,Nashik,Not Enrolled in School,All (6-14 yrs),0.7,
+2018,Maharashtra,Pune,Can Do At Least Subtraction,Std III-V,54.4,
+2022,Maharashtra,Pune,Can Do At Least Subtraction,Std III-V,47.4,
+2024,Maharashtra,Pune,Can Do At Least Subtraction,Std III-V,59.7,
+2018,Maharashtra,Pune,Can Do Division,Std VI-VIII,45.4,
+2022,Maharashtra,Pune,Can Do Division,Std VI-VIII,35.7,
+2024,Maharashtra,Pune,Can Do Division,Std VI-VIII,44.1,
+2018,Maharashtra,Pune,Can Read Std II Level Text,Std III-V,71.7,
+2022,Maharashtra,Pune,Can Read Std II Level Text,Std III-V,54.1,
+2024,Maharashtra,Pune,Can Read Std II Level Text,Std III-V,66.1,
+2018,Maharashtra,Pune,Can Read Std II Level Text,Std VI-VIII,86.1,
+2022,Maharashtra,Pune,Can Read Std II Level Text,Std VI-VIII,83.8,
+2024,Maharashtra,Pune,Can Read Std II Level Text,Std VI-VIII,81.8,
+2018,Maharashtra,Pune,Enrolled in Govt School,All (6-14 yrs),56.4,
+2022,Maharashtra,Pune,Enrolled in Govt School,All (6-14 yrs),65.6,
+2024,Maharashtra,Pune,Enrolled in Govt School,All (6-14 yrs),58.0,
+2018,Maharashtra,Pune,Not Enrolled in School,All (6-14 yrs),0.5,
+2022,Maharashtra,Pune,Not Enrolled in School,All (6-14 yrs),0.1,
+2024,Maharashtra,Pune,Not Enrolled in School,All (6-14 yrs),0.4,
+2018,Odisha,Central Odisha,Can Do At Least Subtraction,Std III-V,52.7,
+2022,Odisha,Central Odisha,Can Do At Least Subtraction,Std III-V,52.2,
+2024,Odisha,Central Odisha,Can Do At Least Subtraction,Std III-V,63.1,
+2018,Odisha,Central Odisha,Can Do Division,Std VI-VIII,48.5,
+2022,Odisha,Central Odisha,Can Do Division,Std VI-VIII,46.0,
+2024,Odisha,Central Odisha,Can Do Division,Std VI-VIII,53.8,
+2018,Odisha,Central Odisha,Can Read Std II Level Text,Std III-V,60.4,
+2022,Odisha,Central Odisha,Can Read Std II Level Text,Std III-V,53.9,
+2024,Odisha,Central Odisha,Can Read Std II Level Text,Std III-V,66.0,
+2018,Odisha,Central Odisha,Can Read Std II Level Text,Std VI-VIII,77.9,
+2022,Odisha,Central Odisha,Can Read Std II Level Text,Std VI-VIII,74.5,
+2024,Odisha,Central Odisha,Can Read Std II Level Text,Std VI-VIII,81.4,
+2018,Odisha,Central Odisha,Enrolled in Govt School,All (6-14 yrs),85.7,
+2022,Odisha,Central Odisha,Enrolled in Govt School,All (6-14 yrs),90.9,
+2024,Odisha,Central Odisha,Enrolled in Govt School,All (6-14 yrs),86.0,
+2018,Odisha,Central Odisha,Not Enrolled in School,All (6-14 yrs),0.3,
+2022,Odisha,Central Odisha,Not Enrolled in School,All (6-14 yrs),0.1,
+2024,Odisha,Central Odisha,Not Enrolled in School,All (6-14 yrs),0.8,
+2018,Odisha,North Odisha,Can Do At Least Subtraction,Std III-V,34.9,
+2022,Odisha,North Odisha,Can Do At Least Subtraction,Std III-V,40.1,
+2024,Odisha,North Odisha,Can Do At Least Subtraction,Std III-V,46.9,
+2018,Odisha,North Odisha,Can Do Division,Std VI-VIII,33.0,
+2022,Odisha,North Odisha,Can Do Division,Std VI-VIII,39.5,
+2024,Odisha,North Odisha,Can Do Division,Std VI-VIII,40.5,
+2018,Odisha,North Odisha,Can Read Std II Level Text,Std III-V,46.4,
+2022,Odisha,North Odisha,Can Read Std II Level Text,Std III-V,44.2,
+2024,Odisha,North Odisha,Can Read Std II Level Text,Std III-V,50.3,
+2018,Odisha,North Odisha,Can Read Std II Level Text,Std VI-VIII,68.2,
+2022,Odisha,North Odisha,Can Read Std II Level Text,Std VI-VIII,69.6,
+2024,Odisha,North Odisha,Can Read Std II Level Text,Std VI-VIII,68.7,
+2018,Odisha,North Odisha,Enrolled in Govt School,All (6-14 yrs),89.5,
+2022,Odisha,North Odisha,Enrolled in Govt School,All (6-14 yrs),91.6,
+2024,Odisha,North Odisha,Enrolled in Govt School,All (6-14 yrs),89.0,
+2018,Odisha,North Odisha,Not Enrolled in School,All (6-14 yrs),0.8,
+2022,Odisha,North Odisha,Not Enrolled in School,All (6-14 yrs),0.5,
+2024,Odisha,North Odisha,Not Enrolled in School,All (6-14 yrs),0.8,
+2018,Odisha,Odisha (State Total),Can Do At Least Subtraction,Std III-V,42.3,
+2022,Odisha,Odisha (State Total),Can Do At Least Subtraction,Std III-V,46.4,
+2024,Odisha,Odisha (State Total),Can Do At Least Subtraction,Std III-V,58.2,
+2018,Odisha,Odisha (State Total),Can Do Division,Std VI-VIII,47.5,
+2022,Odisha,Odisha (State Total),Can Do Division,Std VI-VIII,53.4,
+2024,Odisha,Odisha (State Total),Can Do Division,Std VI-VIII,60.5,
+2018,Odisha,Odisha (State Total),Can Read Std II Level Text,Std III-V,37.2,
+2022,Odisha,Odisha (State Total),Can Read Std II Level Text,Std III-V,36.4,
+2024,Odisha,Odisha (State Total),Can Read Std II Level Text,Std III-V,46.6,
+2018,Odisha,Odisha (State Total),Can Read Std II Level Text,Std VI-VIII,66.8,
+2022,Odisha,Odisha (State Total),Can Read Std II Level Text,Std VI-VIII,68.6,
+2024,Odisha,Odisha (State Total),Can Read Std II Level Text,Std VI-VIII,73.9,
+2018,Odisha,Odisha (State Total),Enrolled in Govt School,All (6-14 yrs),84.7,
+2022,Odisha,Odisha (State Total),Enrolled in Govt School,All (6-14 yrs),88.3,
+2024,Odisha,Odisha (State Total),Enrolled in Govt School,All (6-14 yrs),85.6,
+2018,Odisha,Odisha (State Total),Not Enrolled in School,All (6-14 yrs),3.5,
+2022,Odisha,Odisha (State Total),Not Enrolled in School,All (6-14 yrs),2.0,
+2024,Odisha,Odisha (State Total),Not Enrolled in School,All (6-14 yrs),2.5,
+2018,Odisha,South Odisha,Can Do At Least Subtraction,Std III-V,31.8,
+2022,Odisha,South Odisha,Can Do At Least Subtraction,Std III-V,24.7,
+2024,Odisha,South Odisha,Can Do At Least Subtraction,Std III-V,30.3,
+2018,Odisha,South Odisha,Can Do Division,Std VI-VIII,25.9,
+2022,Odisha,South Odisha,Can Do Division,Std VI-VIII,27.8,
+2024,Odisha,South Odisha,Can Do Division,Std VI-VIII,33.3,
+2018,Odisha,South Odisha,Can Read Std II Level Text,Std III-V,38.2,
+2022,Odisha,South Odisha,Can Read Std II Level Text,Std III-V,23.1,
+2024,Odisha,South Odisha,Can Read Std II Level Text,Std III-V,30.2,
+2018,Odisha,South Odisha,Can Read Std II Level Text,Std VI-VIII,56.4,
+2022,Odisha,South Odisha,Can Read Std II Level Text,Std VI-VIII,50.1,
+2024,Odisha,South Odisha,Can Read Std II Level Text,Std VI-VIII,55.2,
+2018,Odisha,South Odisha,Enrolled in Govt School,All (6-14 yrs),89.6,
+2022,Odisha,South Odisha,Enrolled in Govt School,All (6-14 yrs),94.2,
+2024,Odisha,South Odisha,Enrolled in Govt School,All (6-14 yrs),92.1,
+2018,Odisha,South Odisha,Not Enrolled in School,All (6-14 yrs),3.5,
+2022,Odisha,South Odisha,Not Enrolled in School,All (6-14 yrs),1.6,
+2024,Odisha,South Odisha,Not Enrolled in School,All (6-14 yrs),1.8,
+2018,Punjab,Faridkot,Can Do At Least Subtraction,Std III-V,68.6,
+2022,Punjab,Faridkot,Can Do At Least Subtraction,Std III-V,55.3,
+2024,Punjab,Faridkot,Can Do At Least Subtraction,Std III-V,70.3,
+2018,Punjab,Faridkot,Can Do Division,Std VI-VIII,62.6,
+2022,Punjab,Faridkot,Can Do Division,Std VI-VIII,50.6,
+2024,Punjab,Faridkot,Can Do Division,Std VI-VIII,64.6,
+2018,Punjab,Faridkot,Can Read Std II Level Text,Std III-V,62.4,
+2022,Punjab,Faridkot,Can Read Std II Level Text,Std III-V,53.2,
+2024,Punjab,Faridkot,Can Read Std II Level Text,Std III-V,56.8,
+2018,Punjab,Faridkot,Can Read Std II Level Text,Std VI-VIII,84.0,
+2022,Punjab,Faridkot,Can Read Std II Level Text,Std VI-VIII,85.6,
+2024,Punjab,Faridkot,Can Read Std II Level Text,Std VI-VIII,77.8,
+2018,Punjab,Faridkot,Enrolled in Govt School,All (6-14 yrs),53.8,
+2022,Punjab,Faridkot,Enrolled in Govt School,All (6-14 yrs),65.0,
+2024,Punjab,Faridkot,Enrolled in Govt School,All (6-14 yrs),59.7,
+2018,Punjab,Faridkot,Not Enrolled in School,All (6-14 yrs),0.2,
+2022,Punjab,Faridkot,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,Punjab,Faridkot,Not Enrolled in School,All (6-14 yrs),1.0,
+2018,Punjab,Firozpur,Can Do At Least Subtraction,Std III-V,63.1,
+2022,Punjab,Firozpur,Can Do At Least Subtraction,Std III-V,56.0,
+2024,Punjab,Firozpur,Can Do At Least Subtraction,Std III-V,63.2,
+2018,Punjab,Firozpur,Can Do Division,Std VI-VIII,57.6,
+2022,Punjab,Firozpur,Can Do Division,Std VI-VIII,49.7,
+2024,Punjab,Firozpur,Can Do Division,Std VI-VIII,59.9,
+2018,Punjab,Firozpur,Can Read Std II Level Text,Std III-V,62.6,
+2022,Punjab,Firozpur,Can Read Std II Level Text,Std III-V,46.9,
+2024,Punjab,Firozpur,Can Read Std II Level Text,Std III-V,49.2,
+2018,Punjab,Firozpur,Can Read Std II Level Text,Std VI-VIII,86.0,
+2022,Punjab,Firozpur,Can Read Std II Level Text,Std VI-VIII,80.3,
+2024,Punjab,Firozpur,Can Read Std II Level Text,Std VI-VIII,72.8,
+2018,Punjab,Firozpur,Enrolled in Govt School,All (6-14 yrs),50.5,
+2022,Punjab,Firozpur,Enrolled in Govt School,All (6-14 yrs),69.7,
+2024,Punjab,Firozpur,Enrolled in Govt School,All (6-14 yrs),68.3,
+2018,Punjab,Firozpur,Not Enrolled in School,All (6-14 yrs),2.2,
+2022,Punjab,Firozpur,Not Enrolled in School,All (6-14 yrs),0.9,
+2024,Punjab,Firozpur,Not Enrolled in School,All (6-14 yrs),0.7,
+2018,Punjab,Jalandhar,Can Do At Least Subtraction,Std III-V,66.4,
+2022,Punjab,Jalandhar,Can Do At Least Subtraction,Std III-V,56.4,
+2024,Punjab,Jalandhar,Can Do At Least Subtraction,Std III-V,63.9,
+2018,Punjab,Jalandhar,Can Do Division,Std VI-VIII,57.0,
+2022,Punjab,Jalandhar,Can Do Division,Std VI-VIII,42.5,
+2024,Punjab,Jalandhar,Can Do Division,Std VI-VIII,57.7,
+2018,Punjab,Jalandhar,Can Read Std II Level Text,Std III-V,57.2,
+2022,Punjab,Jalandhar,Can Read Std II Level Text,Std III-V,46.9,
+2024,Punjab,Jalandhar,Can Read Std II Level Text,Std III-V,52.2,
+2018,Punjab,Jalandhar,Can Read Std II Level Text,Std VI-VIII,78.9,
+2022,Punjab,Jalandhar,Can Read Std II Level Text,Std VI-VIII,75.2,
+2024,Punjab,Jalandhar,Can Read Std II Level Text,Std VI-VIII,77.9,
+2018,Punjab,Jalandhar,Enrolled in Govt School,All (6-14 yrs),43.8,
+2022,Punjab,Jalandhar,Enrolled in Govt School,All (6-14 yrs),54.8,
+2024,Punjab,Jalandhar,Enrolled in Govt School,All (6-14 yrs),50.8,
+2018,Punjab,Jalandhar,Not Enrolled in School,All (6-14 yrs),0.9,
+2022,Punjab,Jalandhar,Not Enrolled in School,All (6-14 yrs),1.1,
+2024,Punjab,Jalandhar,Not Enrolled in School,All (6-14 yrs),0.6,
+2018,Punjab,Patiala,Can Do At Least Subtraction,Std III-V,64.6,
+2022,Punjab,Patiala,Can Do At Least Subtraction,Std III-V,61.6,
+2024,Punjab,Patiala,Can Do At Least Subtraction,Std III-V,67.2,
+2018,Punjab,Patiala,Can Do Division,Std VI-VIII,61.3,
+2022,Punjab,Patiala,Can Do Division,Std VI-VIII,48.7,
+2024,Punjab,Patiala,Can Do Division,Std VI-VIII,62.1,
+2018,Punjab,Patiala,Can Read Std II Level Text,Std III-V,58.9,
+2022,Punjab,Patiala,Can Read Std II Level Text,Std III-V,54.3,
+2024,Punjab,Patiala,Can Read Std II Level Text,Std III-V,54.4,
+2018,Punjab,Patiala,Can Read Std II Level Text,Std VI-VIII,82.6,
+2022,Punjab,Patiala,Can Read Std II Level Text,Std VI-VIII,82.1,
+2024,Punjab,Patiala,Can Read Std II Level Text,Std VI-VIII,80.9,
+2018,Punjab,Patiala,Enrolled in Govt School,All (6-14 yrs),45.8,
+2022,Punjab,Patiala,Enrolled in Govt School,All (6-14 yrs),55.5,
+2024,Punjab,Patiala,Enrolled in Govt School,All (6-14 yrs),62.9,
+2018,Punjab,Patiala,Not Enrolled in School,All (6-14 yrs),0.7,
+2022,Punjab,Patiala,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,Punjab,Patiala,Not Enrolled in School,All (6-14 yrs),0.1,
+2018,Punjab,Punjab (State Total),Can Do At Least Subtraction,Std III-V,62.0,
+2022,Punjab,Punjab (State Total),Can Do At Least Subtraction,Std III-V,65.1,
+2024,Punjab,Punjab (State Total),Can Do At Least Subtraction,Std III-V,76.2,
+2018,Punjab,Punjab (State Total),Can Do Division,Std VI-VIII,60.9,
+2022,Punjab,Punjab (State Total),Can Do Division,Std VI-VIII,64.2,
+2024,Punjab,Punjab (State Total),Can Do Division,Std VI-VIII,72.5,
+2018,Punjab,Punjab (State Total),Can Read Std II Level Text,Std III-V,63.3,
+2022,Punjab,Punjab (State Total),Can Read Std II Level Text,Std III-V,61.3,
+2024,Punjab,Punjab (State Total),Can Read Std II Level Text,Std III-V,71.4,
+2018,Punjab,Punjab (State Total),Can Read Std II Level Text,Std VI-VIII,86.1,
+2022,Punjab,Punjab (State Total),Can Read Std II Level Text,Std VI-VIII,83.7,
+2024,Punjab,Punjab (State Total),Can Read Std II Level Text,Std VI-VIII,87.6,
+2018,Punjab,Punjab (State Total),Enrolled in Govt School,All (6-14 yrs),32.6,
+2022,Punjab,Punjab (State Total),Enrolled in Govt School,All (6-14 yrs),37.6,
+2024,Punjab,Punjab (State Total),Enrolled in Govt School,All (6-14 yrs),33.3,
+2018,Punjab,Punjab (State Total),Not Enrolled in School,All (6-14 yrs),0.9,
+2022,Punjab,Punjab (State Total),Not Enrolled in School,All (6-14 yrs),0.5,
+2024,Punjab,Punjab (State Total),Not Enrolled in School,All (6-14 yrs),0.5,
+2018,Punjab,Ropar,Can Do At Least Subtraction,Std III-V,65.8,
+2022,Punjab,Ropar,Can Do At Least Subtraction,Std III-V,67.1,
+2024,Punjab,Ropar,Can Do At Least Subtraction,Std III-V,60.8,
+2018,Punjab,Ropar,Can Do Division,Std VI-VIII,58.9,
+2022,Punjab,Ropar,Can Do Division,Std VI-VIII,50.3,
+2024,Punjab,Ropar,Can Do Division,Std VI-VIII,57.9,
+2018,Punjab,Ropar,Can Read Std II Level Text,Std III-V,58.1,
+2022,Punjab,Ropar,Can Read Std II Level Text,Std III-V,54.6,
+2024,Punjab,Ropar,Can Read Std II Level Text,Std III-V,52.4,
+2018,Punjab,Ropar,Can Read Std II Level Text,Std VI-VIII,85.9,
+2022,Punjab,Ropar,Can Read Std II Level Text,Std VI-VIII,82.4,
+2024,Punjab,Ropar,Can Read Std II Level Text,Std VI-VIII,79.0,
+2018,Punjab,Ropar,Enrolled in Govt School,All (6-14 yrs),45.6,
+2022,Punjab,Ropar,Enrolled in Govt School,All (6-14 yrs),55.3,
+2024,Punjab,Ropar,Enrolled in Govt School,All (6-14 yrs),51.6,
+2018,Punjab,Ropar,Not Enrolled in School,All (6-14 yrs),1.0,
+2022,Punjab,Ropar,Not Enrolled in School,All (6-14 yrs),0.7,
+2024,Punjab,Ropar,Not Enrolled in School,All (6-14 yrs),0.4,
+2018,Rajasthan,Ajmer,Can Do At Least Subtraction,Std III-V,29.7,
+2022,Rajasthan,Ajmer,Can Do At Least Subtraction,Std III-V,21.8,
+2024,Rajasthan,Ajmer,Can Do At Least Subtraction,Std III-V,31.4,
+2018,Rajasthan,Ajmer,Can Do Division,Std VI-VIII,30.4,
+2022,Rajasthan,Ajmer,Can Do Division,Std VI-VIII,24.8,
+2024,Rajasthan,Ajmer,Can Do Division,Std VI-VIII,30.7,
+2018,Rajasthan,Ajmer,Can Read Std II Level Text,Std III-V,33.7,
+2022,Rajasthan,Ajmer,Can Read Std II Level Text,Std III-V,23.1,
+2024,Rajasthan,Ajmer,Can Read Std II Level Text,Std III-V,37.7,
+2018,Rajasthan,Ajmer,Can Read Std II Level Text,Std VI-VIII,60.9,
+2022,Rajasthan,Ajmer,Can Read Std II Level Text,Std VI-VIII,61.9,
+2024,Rajasthan,Ajmer,Can Read Std II Level Text,Std VI-VIII,65.9,
+2018,Rajasthan,Ajmer,Enrolled in Govt School,All (6-14 yrs),61.0,
+2022,Rajasthan,Ajmer,Enrolled in Govt School,All (6-14 yrs),65.4,
+2024,Rajasthan,Ajmer,Enrolled in Govt School,All (6-14 yrs),59.1,
+2018,Rajasthan,Ajmer,Not Enrolled in School,All (6-14 yrs),2.1,
+2022,Rajasthan,Ajmer,Not Enrolled in School,All (6-14 yrs),1.5,
+2024,Rajasthan,Ajmer,Not Enrolled in School,All (6-14 yrs),2.2,
+2018,Rajasthan,Bharatpur,Can Do At Least Subtraction,Std III-V,37.8,
+2022,Rajasthan,Bharatpur,Can Do At Least Subtraction,Std III-V,23.3,
+2024,Rajasthan,Bharatpur,Can Do At Least Subtraction,Std III-V,37.0,
+2018,Rajasthan,Bharatpur,Can Do Division,Std VI-VIII,44.5,
+2022,Rajasthan,Bharatpur,Can Do Division,Std VI-VIII,34.6,
+2024,Rajasthan,Bharatpur,Can Do Division,Std VI-VIII,35.5,
+2018,Rajasthan,Bharatpur,Can Read Std II Level Text,Std III-V,39.0,
+2022,Rajasthan,Bharatpur,Can Read Std II Level Text,Std III-V,23.8,
+2024,Rajasthan,Bharatpur,Can Read Std II Level Text,Std III-V,32.7,
+2018,Rajasthan,Bharatpur,Can Read Std II Level Text,Std VI-VIII,73.0,
+2022,Rajasthan,Bharatpur,Can Read Std II Level Text,Std VI-VIII,58.4,
+2024,Rajasthan,Bharatpur,Can Read Std II Level Text,Std VI-VIII,65.8,
+2018,Rajasthan,Bharatpur,Enrolled in Govt School,All (6-14 yrs),49.8,
+2022,Rajasthan,Bharatpur,Enrolled in Govt School,All (6-14 yrs),64.2,
+2024,Rajasthan,Bharatpur,Enrolled in Govt School,All (6-14 yrs),52.2,
+2018,Rajasthan,Bharatpur,Not Enrolled in School,All (6-14 yrs),2.7,
+2022,Rajasthan,Bharatpur,Not Enrolled in School,All (6-14 yrs),1.1,
+2024,Rajasthan,Bharatpur,Not Enrolled in School,All (6-14 yrs),2.4,
+2018,Rajasthan,Bikaner,Can Do At Least Subtraction,Std III-V,35.9,
+2022,Rajasthan,Bikaner,Can Do At Least Subtraction,Std III-V,31.8,
+2024,Rajasthan,Bikaner,Can Do At Least Subtraction,Std III-V,45.7,
+2018,Rajasthan,Bikaner,Can Do Division,Std VI-VIII,42.4,
+2022,Rajasthan,Bikaner,Can Do Division,Std VI-VIII,40.3,
+2024,Rajasthan,Bikaner,Can Do Division,Std VI-VIII,41.3,
+2018,Rajasthan,Bikaner,Can Read Std II Level Text,Std III-V,34.6,
+2022,Rajasthan,Bikaner,Can Read Std II Level Text,Std III-V,29.1,
+2024,Rajasthan,Bikaner,Can Read Std II Level Text,Std III-V,42.0,
+2018,Rajasthan,Bikaner,Can Read Std II Level Text,Std VI-VIII,75.1,
+2022,Rajasthan,Bikaner,Can Read Std II Level Text,Std VI-VIII,64.9,
+2024,Rajasthan,Bikaner,Can Read Std II Level Text,Std VI-VIII,72.1,
+2018,Rajasthan,Bikaner,Enrolled in Govt School,All (6-14 yrs),57.2,
+2022,Rajasthan,Bikaner,Enrolled in Govt School,All (6-14 yrs),60.0,
+2024,Rajasthan,Bikaner,Enrolled in Govt School,All (6-14 yrs),51.9,
+2018,Rajasthan,Bikaner,Not Enrolled in School,All (6-14 yrs),2.5,
+2022,Rajasthan,Bikaner,Not Enrolled in School,All (6-14 yrs),2.4,
+2024,Rajasthan,Bikaner,Not Enrolled in School,All (6-14 yrs),1.5,
+2018,Rajasthan,Jaipur,Can Do At Least Subtraction,Std III-V,44.6,
+2022,Rajasthan,Jaipur,Can Do At Least Subtraction,Std III-V,36.2,
+2024,Rajasthan,Jaipur,Can Do At Least Subtraction,Std III-V,45.4,
+2018,Rajasthan,Jaipur,Can Do Division,Std VI-VIII,44.5,
+2022,Rajasthan,Jaipur,Can Do Division,Std VI-VIII,44.9,
+2024,Rajasthan,Jaipur,Can Do Division,Std VI-VIII,41.4,
+2018,Rajasthan,Jaipur,Can Read Std II Level Text,Std III-V,49.4,
+2022,Rajasthan,Jaipur,Can Read Std II Level Text,Std III-V,39.1,
+2024,Rajasthan,Jaipur,Can Read Std II Level Text,Std III-V,40.4,
+2018,Rajasthan,Jaipur,Can Read Std II Level Text,Std VI-VIII,82.0,
+2022,Rajasthan,Jaipur,Can Read Std II Level Text,Std VI-VIII,76.1,
+2024,Rajasthan,Jaipur,Can Read Std II Level Text,Std VI-VIII,72.9,
+2018,Rajasthan,Jaipur,Enrolled in Govt School,All (6-14 yrs),41.9,
+2022,Rajasthan,Jaipur,Enrolled in Govt School,All (6-14 yrs),52.2,
+2024,Rajasthan,Jaipur,Enrolled in Govt School,All (6-14 yrs),41.5,
+2018,Rajasthan,Jaipur,Not Enrolled in School,All (6-14 yrs),1.7,
+2022,Rajasthan,Jaipur,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,Rajasthan,Jaipur,Not Enrolled in School,All (6-14 yrs),1.0,
+2018,Rajasthan,Jodhpur,Can Do At Least Subtraction,Std III-V,23.6,
+2022,Rajasthan,Jodhpur,Can Do At Least Subtraction,Std III-V,14.7,
+2024,Rajasthan,Jodhpur,Can Do At Least Subtraction,Std III-V,22.2,
+2018,Rajasthan,Jodhpur,Can Do Division,Std VI-VIII,31.2,
+2022,Rajasthan,Jodhpur,Can Do Division,Std VI-VIII,23.7,
+2024,Rajasthan,Jodhpur,Can Do Division,Std VI-VIII,24.6,
+2018,Rajasthan,Jodhpur,Can Read Std II Level Text,Std III-V,27.4,
+2022,Rajasthan,Jodhpur,Can Read Std II Level Text,Std III-V,27.5,
+2024,Rajasthan,Jodhpur,Can Read Std II Level Text,Std III-V,24.3,
+2018,Rajasthan,Jodhpur,Can Read Std II Level Text,Std VI-VIII,66.0,
+2022,Rajasthan,Jodhpur,Can Read Std II Level Text,Std VI-VIII,62.7,
+2024,Rajasthan,Jodhpur,Can Read Std II Level Text,Std VI-VIII,57.1,
+2018,Rajasthan,Jodhpur,Enrolled in Govt School,All (6-14 yrs),66.5,
+2022,Rajasthan,Jodhpur,Enrolled in Govt School,All (6-14 yrs),76.3,
+2024,Rajasthan,Jodhpur,Enrolled in Govt School,All (6-14 yrs),65.8,
+2018,Rajasthan,Jodhpur,Not Enrolled in School,All (6-14 yrs),6.8,
+2022,Rajasthan,Jodhpur,Not Enrolled in School,All (6-14 yrs),4.7,
+2024,Rajasthan,Jodhpur,Not Enrolled in School,All (6-14 yrs),3.4,
+2018,Rajasthan,Kota,Can Do At Least Subtraction,Std III-V,32.0,
+2022,Rajasthan,Kota,Can Do At Least Subtraction,Std III-V,19.8,
+2024,Rajasthan,Kota,Can Do At Least Subtraction,Std III-V,26.8,
+2018,Rajasthan,Kota,Can Do Division,Std VI-VIII,39.0,
+2022,Rajasthan,Kota,Can Do Division,Std VI-VIII,25.7,
+2024,Rajasthan,Kota,Can Do Division,Std VI-VIII,27.4,
+2018,Rajasthan,Kota,Can Read Std II Level Text,Std III-V,33.4,
+2022,Rajasthan,Kota,Can Read Std II Level Text,Std III-V,20.7,
+2024,Rajasthan,Kota,Can Read Std II Level Text,Std III-V,32.4,
+2018,Rajasthan,Kota,Can Read Std II Level Text,Std VI-VIII,70.2,
+2022,Rajasthan,Kota,Can Read Std II Level Text,Std VI-VIII,57.9,
+2024,Rajasthan,Kota,Can Read Std II Level Text,Std VI-VIII,60.3,
+2018,Rajasthan,Kota,Enrolled in Govt School,All (6-14 yrs),68.5,
+2022,Rajasthan,Kota,Enrolled in Govt School,All (6-14 yrs),78.2,
+2024,Rajasthan,Kota,Enrolled in Govt School,All (6-14 yrs),73.6,
+2018,Rajasthan,Kota,Not Enrolled in School,All (6-14 yrs),2.9,
+2022,Rajasthan,Kota,Not Enrolled in School,All (6-14 yrs),0.7,
+2024,Rajasthan,Kota,Not Enrolled in School,All (6-14 yrs),1.9,
+2018,Rajasthan,Rajasthan (State Total),Can Do At Least Subtraction,Std III-V,32.5,
+2022,Rajasthan,Rajasthan (State Total),Can Do At Least Subtraction,Std III-V,43.0,
+2024,Rajasthan,Rajasthan (State Total),Can Do At Least Subtraction,Std III-V,56.3,
+2018,Rajasthan,Rajasthan (State Total),Can Do Division,Std VI-VIII,36.3,
+2022,Rajasthan,Rajasthan (State Total),Can Do Division,Std VI-VIII,47.4,
+2024,Rajasthan,Rajasthan (State Total),Can Do Division,Std VI-VIII,56.6,
+2018,Rajasthan,Rajasthan (State Total),Can Read Std II Level Text,Std III-V,35.8,
+2022,Rajasthan,Rajasthan (State Total),Can Read Std II Level Text,Std III-V,41.4,
+2024,Rajasthan,Rajasthan (State Total),Can Read Std II Level Text,Std III-V,51.1,
+2018,Rajasthan,Rajasthan (State Total),Can Read Std II Level Text,Std VI-VIII,63.4,
+2022,Rajasthan,Rajasthan (State Total),Can Read Std II Level Text,Std VI-VIII,69.0,
+2024,Rajasthan,Rajasthan (State Total),Can Read Std II Level Text,Std VI-VIII,74.0,
+2018,Rajasthan,Rajasthan (State Total),Enrolled in Govt School,All (6-14 yrs),73.3,
+2022,Rajasthan,Rajasthan (State Total),Enrolled in Govt School,All (6-14 yrs),77.8,
+2024,Rajasthan,Rajasthan (State Total),Enrolled in Govt School,All (6-14 yrs),70.1,
+2018,Rajasthan,Rajasthan (State Total),Not Enrolled in School,All (6-14 yrs),5.1,
+2022,Rajasthan,Rajasthan (State Total),Not Enrolled in School,All (6-14 yrs),2.8,
+2024,Rajasthan,Rajasthan (State Total),Not Enrolled in School,All (6-14 yrs),3.5,
+2018,Rajasthan,Udaipur,Can Do At Least Subtraction,Std III-V,19.9,
+2022,Rajasthan,Udaipur,Can Do At Least Subtraction,Std III-V,11.7,
+2024,Rajasthan,Udaipur,Can Do At Least Subtraction,Std III-V,21.5,
+2018,Rajasthan,Udaipur,Can Do Division,Std VI-VIII,20.3,
+2022,Rajasthan,Udaipur,Can Do Division,Std VI-VIII,12.9,
+2024,Rajasthan,Udaipur,Can Do Division,Std VI-VIII,15.0,
+2018,Rajasthan,Udaipur,Can Read Std II Level Text,Std III-V,27.0,
+2022,Rajasthan,Udaipur,Can Read Std II Level Text,Std III-V,19.9,
+2024,Rajasthan,Udaipur,Can Read Std II Level Text,Std III-V,26.2,
+2018,Rajasthan,Udaipur,Can Read Std II Level Text,Std VI-VIII,64.7,
+2022,Rajasthan,Udaipur,Can Read Std II Level Text,Std VI-VIII,49.1,
+2024,Rajasthan,Udaipur,Can Read Std II Level Text,Std VI-VIII,49.5,
+2018,Rajasthan,Udaipur,Enrolled in Govt School,All (6-14 yrs),75.3,
+2022,Rajasthan,Udaipur,Enrolled in Govt School,All (6-14 yrs),82.0,
+2024,Rajasthan,Udaipur,Enrolled in Govt School,All (6-14 yrs),73.7,
+2018,Rajasthan,Udaipur,Not Enrolled in School,All (6-14 yrs),5.5,
+2022,Rajasthan,Udaipur,Not Enrolled in School,All (6-14 yrs),1.9,
+2024,Rajasthan,Udaipur,Not Enrolled in School,All (6-14 yrs),2.4,
+2018,Uttar Pradesh,Agra,Can Do At Least Subtraction,Std III-V,48.1,
+2022,Uttar Pradesh,Agra,Can Do At Least Subtraction,Std III-V,51.1,
+2024,Uttar Pradesh,Agra,Can Do At Least Subtraction,Std III-V,57.3,
+2018,Uttar Pradesh,Agra,Can Do Division,Std VI-VIII,54.0,
+2022,Uttar Pradesh,Agra,Can Do Division,Std VI-VIII,54.0,
+2024,Uttar Pradesh,Agra,Can Do Division,Std VI-VIII,55.3,
+2018,Uttar Pradesh,Agra,Can Read Std II Level Text,Std III-V,46.3,
+2022,Uttar Pradesh,Agra,Can Read Std II Level Text,Std III-V,40.7,
+2024,Uttar Pradesh,Agra,Can Read Std II Level Text,Std III-V,53.0,
+2018,Uttar Pradesh,Agra,Can Read Std II Level Text,Std VI-VIII,74.5,
+2022,Uttar Pradesh,Agra,Can Read Std II Level Text,Std VI-VIII,68.3,
+2024,Uttar Pradesh,Agra,Can Read Std II Level Text,Std VI-VIII,70.8,
+2018,Uttar Pradesh,Agra,Enrolled in Govt School,All (6-14 yrs),34.7,
+2022,Uttar Pradesh,Agra,Enrolled in Govt School,All (6-14 yrs),45.4,
+2024,Uttar Pradesh,Agra,Enrolled in Govt School,All (6-14 yrs),40.3,
+2018,Uttar Pradesh,Agra,Not Enrolled in School,All (6-14 yrs),3.1,
+2022,Uttar Pradesh,Agra,Not Enrolled in School,All (6-14 yrs),4.0,
+2024,Uttar Pradesh,Agra,Not Enrolled in School,All (6-14 yrs),2.6,
+2018,Uttar Pradesh,Aligarh,Can Do At Least Subtraction,Std III-V,45.3,
+2022,Uttar Pradesh,Aligarh,Can Do At Least Subtraction,Std III-V,45.8,
+2024,Uttar Pradesh,Aligarh,Can Do At Least Subtraction,Std III-V,56.1,
+2018,Uttar Pradesh,Aligarh,Can Do Division,Std VI-VIII,46.7,
+2022,Uttar Pradesh,Aligarh,Can Do Division,Std VI-VIII,44.4,
+2024,Uttar Pradesh,Aligarh,Can Do Division,Std VI-VIII,50.6,
+2018,Uttar Pradesh,Aligarh,Can Read Std II Level Text,Std III-V,46.7,
+2022,Uttar Pradesh,Aligarh,Can Read Std II Level Text,Std III-V,35.9,
+2024,Uttar Pradesh,Aligarh,Can Read Std II Level Text,Std III-V,51.1,
+2018,Uttar Pradesh,Aligarh,Can Read Std II Level Text,Std VI-VIII,66.3,
+2022,Uttar Pradesh,Aligarh,Can Read Std II Level Text,Std VI-VIII,64.4,
+2024,Uttar Pradesh,Aligarh,Can Read Std II Level Text,Std VI-VIII,66.7,
+2018,Uttar Pradesh,Aligarh,Enrolled in Govt School,All (6-14 yrs),39.7,
+2022,Uttar Pradesh,Aligarh,Enrolled in Govt School,All (6-14 yrs),55.0,
+2024,Uttar Pradesh,Aligarh,Enrolled in Govt School,All (6-14 yrs),47.0,
+2018,Uttar Pradesh,Aligarh,Not Enrolled in School,All (6-14 yrs),5.6,
+2022,Uttar Pradesh,Aligarh,Not Enrolled in School,All (6-14 yrs),2.2,
+2024,Uttar Pradesh,Aligarh,Not Enrolled in School,All (6-14 yrs),3.4,
+2018,Uttar Pradesh,Ayodhya,Can Do At Least Subtraction,Std III-V,34.0,
+2022,Uttar Pradesh,Ayodhya,Can Do At Least Subtraction,Std III-V,35.9,
+2024,Uttar Pradesh,Ayodhya,Can Do At Least Subtraction,Std III-V,48.5,
+2018,Uttar Pradesh,Ayodhya,Can Do Division,Std VI-VIII,27.5,
+2022,Uttar Pradesh,Ayodhya,Can Do Division,Std VI-VIII,39.1,
+2024,Uttar Pradesh,Ayodhya,Can Do Division,Std VI-VIII,44.4,
+2018,Uttar Pradesh,Ayodhya,Can Read Std II Level Text,Std III-V,38.9,
+2022,Uttar Pradesh,Ayodhya,Can Read Std II Level Text,Std III-V,32.0,
+2024,Uttar Pradesh,Ayodhya,Can Read Std II Level Text,Std III-V,51.9,
+2018,Uttar Pradesh,Ayodhya,Can Read Std II Level Text,Std VI-VIII,62.7,
+2022,Uttar Pradesh,Ayodhya,Can Read Std II Level Text,Std VI-VIII,62.5,
+2024,Uttar Pradesh,Ayodhya,Can Read Std II Level Text,Std VI-VIII,67.7,
+2018,Uttar Pradesh,Ayodhya,Enrolled in Govt School,All (6-14 yrs),44.4,
+2022,Uttar Pradesh,Ayodhya,Enrolled in Govt School,All (6-14 yrs),61.5,
+2024,Uttar Pradesh,Ayodhya,Enrolled in Govt School,All (6-14 yrs),50.0,
+2018,Uttar Pradesh,Ayodhya,Not Enrolled in School,All (6-14 yrs),3.1,
+2022,Uttar Pradesh,Ayodhya,Not Enrolled in School,All (6-14 yrs),2.3,
+2024,Uttar Pradesh,Ayodhya,Not Enrolled in School,All (6-14 yrs),2.9,
+2018,Uttar Pradesh,Azamgarh,Can Do At Least Subtraction,Std III-V,51.3,
+2022,Uttar Pradesh,Azamgarh,Can Do At Least Subtraction,Std III-V,52.8,
+2024,Uttar Pradesh,Azamgarh,Can Do At Least Subtraction,Std III-V,62.6,
+2018,Uttar Pradesh,Azamgarh,Can Do Division,Std VI-VIII,52.0,
+2022,Uttar Pradesh,Azamgarh,Can Do Division,Std VI-VIII,57.3,
+2024,Uttar Pradesh,Azamgarh,Can Do Division,Std VI-VIII,59.3,
+2018,Uttar Pradesh,Azamgarh,Can Read Std II Level Text,Std III-V,48.2,
+2022,Uttar Pradesh,Azamgarh,Can Read Std II Level Text,Std III-V,43.6,
+2024,Uttar Pradesh,Azamgarh,Can Read Std II Level Text,Std III-V,50.0,
+2018,Uttar Pradesh,Azamgarh,Can Read Std II Level Text,Std VI-VIII,74.4,
+2022,Uttar Pradesh,Azamgarh,Can Read Std II Level Text,Std VI-VIII,73.6,
+2024,Uttar Pradesh,Azamgarh,Can Read Std II Level Text,Std VI-VIII,71.8,
+2018,Uttar Pradesh,Azamgarh,Enrolled in Govt School,All (6-14 yrs),34.0,
+2022,Uttar Pradesh,Azamgarh,Enrolled in Govt School,All (6-14 yrs),52.6,
+2024,Uttar Pradesh,Azamgarh,Enrolled in Govt School,All (6-14 yrs),39.9,
+2018,Uttar Pradesh,Azamgarh,Not Enrolled in School,All (6-14 yrs),1.5,
+2022,Uttar Pradesh,Azamgarh,Not Enrolled in School,All (6-14 yrs),0.5,
+2024,Uttar Pradesh,Azamgarh,Not Enrolled in School,All (6-14 yrs),1.4,
+2018,Uttar Pradesh,Bareilly,Can Do At Least Subtraction,Std III-V,28.5,
+2022,Uttar Pradesh,Bareilly,Can Do At Least Subtraction,Std III-V,30.3,
+2024,Uttar Pradesh,Bareilly,Can Do At Least Subtraction,Std III-V,43.0,
+2018,Uttar Pradesh,Bareilly,Can Do Division,Std VI-VIII,25.8,
+2022,Uttar Pradesh,Bareilly,Can Do Division,Std VI-VIII,31.2,
+2024,Uttar Pradesh,Bareilly,Can Do Division,Std VI-VIII,41.2,
+2018,Uttar Pradesh,Bareilly,Can Read Std II Level Text,Std III-V,29.6,
+2022,Uttar Pradesh,Bareilly,Can Read Std II Level Text,Std III-V,24.4,
+2024,Uttar Pradesh,Bareilly,Can Read Std II Level Text,Std III-V,37.1,
+2018,Uttar Pradesh,Bareilly,Can Read Std II Level Text,Std VI-VIII,55.6,
+2022,Uttar Pradesh,Bareilly,Can Read Std II Level Text,Std VI-VIII,50.5,
+2024,Uttar Pradesh,Bareilly,Can Read Std II Level Text,Std VI-VIII,62.6,
+2018,Uttar Pradesh,Bareilly,Enrolled in Govt School,All (6-14 yrs),47.6,
+2022,Uttar Pradesh,Bareilly,Enrolled in Govt School,All (6-14 yrs),60.7,
+2024,Uttar Pradesh,Bareilly,Enrolled in Govt School,All (6-14 yrs),48.9,
+2018,Uttar Pradesh,Bareilly,Not Enrolled in School,All (6-14 yrs),12.6,
+2022,Uttar Pradesh,Bareilly,Not Enrolled in School,All (6-14 yrs),6.3,
+2024,Uttar Pradesh,Bareilly,Not Enrolled in School,All (6-14 yrs),8.6,
+2018,Uttar Pradesh,Basti,Can Do At Least Subtraction,Std III-V,41.9,
+2022,Uttar Pradesh,Basti,Can Do At Least Subtraction,Std III-V,35.6,
+2024,Uttar Pradesh,Basti,Can Do At Least Subtraction,Std III-V,57.1,
+2018,Uttar Pradesh,Basti,Can Do Division,Std VI-VIII,38.0,
+2022,Uttar Pradesh,Basti,Can Do Division,Std VI-VIII,45.1,
+2024,Uttar Pradesh,Basti,Can Do Division,Std VI-VIII,51.6,
+2018,Uttar Pradesh,Basti,Can Read Std II Level Text,Std III-V,36.0,
+2022,Uttar Pradesh,Basti,Can Read Std II Level Text,Std III-V,35.2,
+2024,Uttar Pradesh,Basti,Can Read Std II Level Text,Std III-V,47.2,
+2018,Uttar Pradesh,Basti,Can Read Std II Level Text,Std VI-VIII,64.5,
+2022,Uttar Pradesh,Basti,Can Read Std II Level Text,Std VI-VIII,64.7,
+2024,Uttar Pradesh,Basti,Can Read Std II Level Text,Std VI-VIII,70.8,
+2018,Uttar Pradesh,Basti,Enrolled in Govt School,All (6-14 yrs),40.5,
+2022,Uttar Pradesh,Basti,Enrolled in Govt School,All (6-14 yrs),61.6,
+2024,Uttar Pradesh,Basti,Enrolled in Govt School,All (6-14 yrs),38.8,
+2018,Uttar Pradesh,Basti,Not Enrolled in School,All (6-14 yrs),3.5,
+2022,Uttar Pradesh,Basti,Not Enrolled in School,All (6-14 yrs),2.5,
+2024,Uttar Pradesh,Basti,Not Enrolled in School,All (6-14 yrs),3.1,
+2018,Uttar Pradesh,Chitrakoot,Can Do At Least Subtraction,Std III-V,38.3,
+2022,Uttar Pradesh,Chitrakoot,Can Do At Least Subtraction,Std III-V,41.4,
+2024,Uttar Pradesh,Chitrakoot,Can Do At Least Subtraction,Std III-V,46.0,
+2018,Uttar Pradesh,Chitrakoot,Can Do Division,Std VI-VIII,41.4,
+2022,Uttar Pradesh,Chitrakoot,Can Do Division,Std VI-VIII,46.7,
+2024,Uttar Pradesh,Chitrakoot,Can Do Division,Std VI-VIII,45.0,
+2018,Uttar Pradesh,Chitrakoot,Can Read Std II Level Text,Std III-V,33.9,
+2022,Uttar Pradesh,Chitrakoot,Can Read Std II Level Text,Std III-V,35.2,
+2024,Uttar Pradesh,Chitrakoot,Can Read Std II Level Text,Std III-V,37.5,
+2018,Uttar Pradesh,Chitrakoot,Can Read Std II Level Text,Std VI-VIII,60.0,
+2022,Uttar Pradesh,Chitrakoot,Can Read Std II Level Text,Std VI-VIII,65.2,
+2024,Uttar Pradesh,Chitrakoot,Can Read Std II Level Text,Std VI-VIII,62.6,
+2018,Uttar Pradesh,Chitrakoot,Enrolled in Govt School,All (6-14 yrs),65.1,
+2022,Uttar Pradesh,Chitrakoot,Enrolled in Govt School,All (6-14 yrs),75.4,
+2024,Uttar Pradesh,Chitrakoot,Enrolled in Govt School,All (6-14 yrs),71.9,
+2018,Uttar Pradesh,Chitrakoot,Not Enrolled in School,All (6-14 yrs),3.7,
+2022,Uttar Pradesh,Chitrakoot,Not Enrolled in School,All (6-14 yrs),3.2,
+2024,Uttar Pradesh,Chitrakoot,Not Enrolled in School,All (6-14 yrs),3.3,
+2018,Uttar Pradesh,Devipatan,Can Do At Least Subtraction,Std III-V,30.5,
+2022,Uttar Pradesh,Devipatan,Can Do At Least Subtraction,Std III-V,22.3,
+2024,Uttar Pradesh,Devipatan,Can Do At Least Subtraction,Std III-V,36.7,
+2018,Uttar Pradesh,Devipatan,Can Do Division,Std VI-VIII,31.2,
+2022,Uttar Pradesh,Devipatan,Can Do Division,Std VI-VIII,27.1,
+2024,Uttar Pradesh,Devipatan,Can Do Division,Std VI-VIII,40.6,
+2018,Uttar Pradesh,Devipatan,Can Read Std II Level Text,Std III-V,30.3,
+2022,Uttar Pradesh,Devipatan,Can Read Std II Level Text,Std III-V,19.2,
+2024,Uttar Pradesh,Devipatan,Can Read Std II Level Text,Std III-V,34.9,
+2018,Uttar Pradesh,Devipatan,Can Read Std II Level Text,Std VI-VIII,57.3,
+2022,Uttar Pradesh,Devipatan,Can Read Std II Level Text,Std VI-VIII,48.8,
+2024,Uttar Pradesh,Devipatan,Can Read Std II Level Text,Std VI-VIII,61.2,
+2018,Uttar Pradesh,Devipatan,Enrolled in Govt School,All (6-14 yrs),49.2,
+2022,Uttar Pradesh,Devipatan,Enrolled in Govt School,All (6-14 yrs),69.7,
+2024,Uttar Pradesh,Devipatan,Enrolled in Govt School,All (6-14 yrs),51.0,
+2018,Uttar Pradesh,Devipatan,Not Enrolled in School,All (6-14 yrs),9.3,
+2022,Uttar Pradesh,Devipatan,Not Enrolled in School,All (6-14 yrs),4.2,
+2024,Uttar Pradesh,Devipatan,Not Enrolled in School,All (6-14 yrs),13.8,
+2018,Uttar Pradesh,Gorakhpur,Can Do At Least Subtraction,Std III-V,41.0,
+2022,Uttar Pradesh,Gorakhpur,Can Do At Least Subtraction,Std III-V,48.9,
+2024,Uttar Pradesh,Gorakhpur,Can Do At Least Subtraction,Std III-V,60.3,
+2018,Uttar Pradesh,Gorakhpur,Can Do Division,Std VI-VIII,40.0,
+2022,Uttar Pradesh,Gorakhpur,Can Do Division,Std VI-VIII,55.2,
+2024,Uttar Pradesh,Gorakhpur,Can Do Division,Std VI-VIII,54.8,
+2018,Uttar Pradesh,Gorakhpur,Can Read Std II Level Text,Std III-V,48.6,
+2022,Uttar Pradesh,Gorakhpur,Can Read Std II Level Text,Std III-V,43.1,
+2024,Uttar Pradesh,Gorakhpur,Can Read Std II Level Text,Std III-V,51.4,
+2018,Uttar Pradesh,Gorakhpur,Can Read Std II Level Text,Std VI-VIII,75.2,
+2022,Uttar Pradesh,Gorakhpur,Can Read Std II Level Text,Std VI-VIII,73.9,
+2024,Uttar Pradesh,Gorakhpur,Can Read Std II Level Text,Std VI-VIII,73.7,
+2018,Uttar Pradesh,Gorakhpur,Enrolled in Govt School,All (6-14 yrs),38.7,
+2022,Uttar Pradesh,Gorakhpur,Enrolled in Govt School,All (6-14 yrs),56.1,
+2024,Uttar Pradesh,Gorakhpur,Enrolled in Govt School,All (6-14 yrs),35.8,
+2018,Uttar Pradesh,Gorakhpur,Not Enrolled in School,All (6-14 yrs),2.0,
+2022,Uttar Pradesh,Gorakhpur,Not Enrolled in School,All (6-14 yrs),1.3,
+2024,Uttar Pradesh,Gorakhpur,Not Enrolled in School,All (6-14 yrs),1.4,
+2018,Uttar Pradesh,Jhansi,Can Do At Least Subtraction,Std III-V,40.4,
+2022,Uttar Pradesh,Jhansi,Can Do At Least Subtraction,Std III-V,42.3,
+2024,Uttar Pradesh,Jhansi,Can Do At Least Subtraction,Std III-V,50.4,
+2018,Uttar Pradesh,Jhansi,Can Do Division,Std VI-VIII,38.9,
+2022,Uttar Pradesh,Jhansi,Can Do Division,Std VI-VIII,50.4,
+2024,Uttar Pradesh,Jhansi,Can Do Division,Std VI-VIII,55.3,
+2018,Uttar Pradesh,Jhansi,Can Read Std II Level Text,Std III-V,39.9,
+2022,Uttar Pradesh,Jhansi,Can Read Std II Level Text,Std III-V,30.3,
+2024,Uttar Pradesh,Jhansi,Can Read Std II Level Text,Std III-V,40.1,
+2018,Uttar Pradesh,Jhansi,Can Read Std II Level Text,Std VI-VIII,66.3,
+2022,Uttar Pradesh,Jhansi,Can Read Std II Level Text,Std VI-VIII,62.8,
+2024,Uttar Pradesh,Jhansi,Can Read Std II Level Text,Std VI-VIII,66.8,
+2018,Uttar Pradesh,Jhansi,Enrolled in Govt School,All (6-14 yrs),60.4,
+2022,Uttar Pradesh,Jhansi,Enrolled in Govt School,All (6-14 yrs),70.4,
+2024,Uttar Pradesh,Jhansi,Enrolled in Govt School,All (6-14 yrs),67.1,
+2018,Uttar Pradesh,Jhansi,Not Enrolled in School,All (6-14 yrs),3.5,
+2022,Uttar Pradesh,Jhansi,Not Enrolled in School,All (6-14 yrs),1.9,
+2024,Uttar Pradesh,Jhansi,Not Enrolled in School,All (6-14 yrs),2.4,
+2018,Uttar Pradesh,Kanpur,Can Do At Least Subtraction,Std III-V,39.5,
+2022,Uttar Pradesh,Kanpur,Can Do At Least Subtraction,Std III-V,41.3,
+2024,Uttar Pradesh,Kanpur,Can Do At Least Subtraction,Std III-V,54.6,
+2018,Uttar Pradesh,Kanpur,Can Do Division,Std VI-VIII,41.7,
+2022,Uttar Pradesh,Kanpur,Can Do Division,Std VI-VIII,47.9,
+2024,Uttar Pradesh,Kanpur,Can Do Division,Std VI-VIII,50.1,
+2018,Uttar Pradesh,Kanpur,Can Read Std II Level Text,Std III-V,40.2,
+2022,Uttar Pradesh,Kanpur,Can Read Std II Level Text,Std III-V,35.7,
+2024,Uttar Pradesh,Kanpur,Can Read Std II Level Text,Std III-V,46.0,
+2018,Uttar Pradesh,Kanpur,Can Read Std II Level Text,Std VI-VIII,65.8,
+2022,Uttar Pradesh,Kanpur,Can Read Std II Level Text,Std VI-VIII,66.7,
+2024,Uttar Pradesh,Kanpur,Can Read Std II Level Text,Std VI-VIII,65.1,
+2018,Uttar Pradesh,Kanpur,Enrolled in Govt School,All (6-14 yrs),45.8,
+2022,Uttar Pradesh,Kanpur,Enrolled in Govt School,All (6-14 yrs),61.0,
+2024,Uttar Pradesh,Kanpur,Enrolled in Govt School,All (6-14 yrs),51.1,
+2018,Uttar Pradesh,Kanpur,Not Enrolled in School,All (6-14 yrs),4.7,
+2022,Uttar Pradesh,Kanpur,Not Enrolled in School,All (6-14 yrs),3.3,
+2024,Uttar Pradesh,Kanpur,Not Enrolled in School,All (6-14 yrs),2.4,
+2018,Uttar Pradesh,Lucknow,Can Do At Least Subtraction,Std III-V,28.7,
+2022,Uttar Pradesh,Lucknow,Can Do At Least Subtraction,Std III-V,31.5,
+2024,Uttar Pradesh,Lucknow,Can Do At Least Subtraction,Std III-V,47.1,
+2018,Uttar Pradesh,Lucknow,Can Do Division,Std VI-VIII,33.2,
+2022,Uttar Pradesh,Lucknow,Can Do Division,Std VI-VIII,31.2,
+2024,Uttar Pradesh,Lucknow,Can Do Division,Std VI-VIII,42.1,
+2018,Uttar Pradesh,Lucknow,Can Read Std II Level Text,Std III-V,32.4,
+2022,Uttar Pradesh,Lucknow,Can Read Std II Level Text,Std III-V,28.3,
+2024,Uttar Pradesh,Lucknow,Can Read Std II Level Text,Std III-V,40.7,
+2018,Uttar Pradesh,Lucknow,Can Read Std II Level Text,Std VI-VIII,61.5,
+2022,Uttar Pradesh,Lucknow,Can Read Std II Level Text,Std VI-VIII,52.8,
+2024,Uttar Pradesh,Lucknow,Can Read Std II Level Text,Std VI-VIII,63.5,
+2018,Uttar Pradesh,Lucknow,Enrolled in Govt School,All (6-14 yrs),52.9,
+2022,Uttar Pradesh,Lucknow,Enrolled in Govt School,All (6-14 yrs),63.9,
+2024,Uttar Pradesh,Lucknow,Enrolled in Govt School,All (6-14 yrs),61.2,
+2018,Uttar Pradesh,Lucknow,Not Enrolled in School,All (6-14 yrs),5.7,
+2022,Uttar Pradesh,Lucknow,Not Enrolled in School,All (6-14 yrs),3.8,
+2024,Uttar Pradesh,Lucknow,Not Enrolled in School,All (6-14 yrs),3.8,
+2018,Uttar Pradesh,Meerut,Can Do At Least Subtraction,Std III-V,56.9,
+2022,Uttar Pradesh,Meerut,Can Do At Least Subtraction,Std III-V,49.7,
+2024,Uttar Pradesh,Meerut,Can Do At Least Subtraction,Std III-V,57.0,
+2018,Uttar Pradesh,Meerut,Can Do Division,Std VI-VIII,58.2,
+2022,Uttar Pradesh,Meerut,Can Do Division,Std VI-VIII,54.8,
+2024,Uttar Pradesh,Meerut,Can Do Division,Std VI-VIII,56.9,
+2018,Uttar Pradesh,Meerut,Can Read Std II Level Text,Std III-V,58.7,
+2022,Uttar Pradesh,Meerut,Can Read Std II Level Text,Std III-V,46.0,
+2024,Uttar Pradesh,Meerut,Can Read Std II Level Text,Std III-V,54.1,
+2018,Uttar Pradesh,Meerut,Can Read Std II Level Text,Std VI-VIII,84.2,
+2022,Uttar Pradesh,Meerut,Can Read Std II Level Text,Std VI-VIII,74.0,
+2024,Uttar Pradesh,Meerut,Can Read Std II Level Text,Std VI-VIII,75.7,
+2018,Uttar Pradesh,Meerut,Enrolled in Govt School,All (6-14 yrs),33.5,
+2022,Uttar Pradesh,Meerut,Enrolled in Govt School,All (6-14 yrs),45.5,
+2024,Uttar Pradesh,Meerut,Enrolled in Govt School,All (6-14 yrs),42.7,
+2018,Uttar Pradesh,Meerut,Not Enrolled in School,All (6-14 yrs),3.6,
+2022,Uttar Pradesh,Meerut,Not Enrolled in School,All (6-14 yrs),2.4,
+2024,Uttar Pradesh,Meerut,Not Enrolled in School,All (6-14 yrs),2.4,
+2018,Uttar Pradesh,Mirzapur,Can Do At Least Subtraction,Std III-V,28.0,
+2022,Uttar Pradesh,Mirzapur,Can Do At Least Subtraction,Std III-V,35.9,
+2024,Uttar Pradesh,Mirzapur,Can Do At Least Subtraction,Std III-V,44.1,
+2018,Uttar Pradesh,Mirzapur,Can Do Division,Std VI-VIII,31.9,
+2022,Uttar Pradesh,Mirzapur,Can Do Division,Std VI-VIII,45.1,
+2024,Uttar Pradesh,Mirzapur,Can Do Division,Std VI-VIII,39.5,
+2018,Uttar Pradesh,Mirzapur,Can Read Std II Level Text,Std III-V,38.9,
+2022,Uttar Pradesh,Mirzapur,Can Read Std II Level Text,Std III-V,39.0,
+2024,Uttar Pradesh,Mirzapur,Can Read Std II Level Text,Std III-V,51.4,
+2018,Uttar Pradesh,Mirzapur,Can Read Std II Level Text,Std VI-VIII,66.3,
+2022,Uttar Pradesh,Mirzapur,Can Read Std II Level Text,Std VI-VIII,69.2,
+2024,Uttar Pradesh,Mirzapur,Can Read Std II Level Text,Std VI-VIII,71.4,
+2018,Uttar Pradesh,Mirzapur,Enrolled in Govt School,All (6-14 yrs),58.4,
+2022,Uttar Pradesh,Mirzapur,Enrolled in Govt School,All (6-14 yrs),65.0,
+2024,Uttar Pradesh,Mirzapur,Enrolled in Govt School,All (6-14 yrs),56.5,
+2018,Uttar Pradesh,Mirzapur,Not Enrolled in School,All (6-14 yrs),3.7,
+2022,Uttar Pradesh,Mirzapur,Not Enrolled in School,All (6-14 yrs),0.8,
+2024,Uttar Pradesh,Mirzapur,Not Enrolled in School,All (6-14 yrs),3.5,
+2018,Uttar Pradesh,Moradabad,Can Do At Least Subtraction,Std III-V,31.7,
+2022,Uttar Pradesh,Moradabad,Can Do At Least Subtraction,Std III-V,36.2,
+2024,Uttar Pradesh,Moradabad,Can Do At Least Subtraction,Std III-V,51.0,
+2018,Uttar Pradesh,Moradabad,Can Do Division,Std VI-VIII,33.5,
+2022,Uttar Pradesh,Moradabad,Can Do Division,Std VI-VIII,33.8,
+2024,Uttar Pradesh,Moradabad,Can Do Division,Std VI-VIII,47.7,
+2018,Uttar Pradesh,Moradabad,Can Read Std II Level Text,Std III-V,35.2,
+2022,Uttar Pradesh,Moradabad,Can Read Std II Level Text,Std III-V,30.3,
+2024,Uttar Pradesh,Moradabad,Can Read Std II Level Text,Std III-V,42.1,
+2018,Uttar Pradesh,Moradabad,Can Read Std II Level Text,Std VI-VIII,65.4,
+2022,Uttar Pradesh,Moradabad,Can Read Std II Level Text,Std VI-VIII,58.8,
+2024,Uttar Pradesh,Moradabad,Can Read Std II Level Text,Std VI-VIII,68.3,
+2018,Uttar Pradesh,Moradabad,Enrolled in Govt School,All (6-14 yrs),35.1,
+2022,Uttar Pradesh,Moradabad,Enrolled in Govt School,All (6-14 yrs),53.3,
+2024,Uttar Pradesh,Moradabad,Enrolled in Govt School,All (6-14 yrs),41.8,
+2018,Uttar Pradesh,Moradabad,Not Enrolled in School,All (6-14 yrs),8.1,
+2022,Uttar Pradesh,Moradabad,Not Enrolled in School,All (6-14 yrs),4.7,
+2024,Uttar Pradesh,Moradabad,Not Enrolled in School,All (6-14 yrs),4.2,
+2018,Uttar Pradesh,Prayagraj,Can Do At Least Subtraction,Std III-V,41.7,
+2022,Uttar Pradesh,Prayagraj,Can Do At Least Subtraction,Std III-V,44.1,
+2024,Uttar Pradesh,Prayagraj,Can Do At Least Subtraction,Std III-V,54.9,
+2018,Uttar Pradesh,Prayagraj,Can Do Division,Std VI-VIII,41.6,
+2022,Uttar Pradesh,Prayagraj,Can Do Division,Std VI-VIII,48.8,
+2024,Uttar Pradesh,Prayagraj,Can Do Division,Std VI-VIII,47.6,
+2018,Uttar Pradesh,Prayagraj,Can Read Std II Level Text,Std III-V,45.3,
+2022,Uttar Pradesh,Prayagraj,Can Read Std II Level Text,Std III-V,38.2,
+2024,Uttar Pradesh,Prayagraj,Can Read Std II Level Text,Std III-V,49.5,
+2018,Uttar Pradesh,Prayagraj,Can Read Std II Level Text,Std VI-VIII,69.5,
+2022,Uttar Pradesh,Prayagraj,Can Read Std II Level Text,Std VI-VIII,64.1,
+2024,Uttar Pradesh,Prayagraj,Can Read Std II Level Text,Std VI-VIII,68.5,
+2018,Uttar Pradesh,Prayagraj,Enrolled in Govt School,All (6-14 yrs),38.9,
+2022,Uttar Pradesh,Prayagraj,Enrolled in Govt School,All (6-14 yrs),63.5,
+2024,Uttar Pradesh,Prayagraj,Enrolled in Govt School,All (6-14 yrs),44.8,
+2018,Uttar Pradesh,Prayagraj,Not Enrolled in School,All (6-14 yrs),3.1,
+2022,Uttar Pradesh,Prayagraj,Not Enrolled in School,All (6-14 yrs),1.5,
+2024,Uttar Pradesh,Prayagraj,Not Enrolled in School,All (6-14 yrs),2.3,
+2018,Uttar Pradesh,Saharanpur,Can Do At Least Subtraction,Std III-V,45.3,
+2022,Uttar Pradesh,Saharanpur,Can Do At Least Subtraction,Std III-V,45.5,
+2024,Uttar Pradesh,Saharanpur,Can Do At Least Subtraction,Std III-V,59.4,
+2018,Uttar Pradesh,Saharanpur,Can Do Division,Std VI-VIII,50.3,
+2022,Uttar Pradesh,Saharanpur,Can Do Division,Std VI-VIII,45.3,
+2024,Uttar Pradesh,Saharanpur,Can Do Division,Std VI-VIII,58.9,
+2018,Uttar Pradesh,Saharanpur,Can Read Std II Level Text,Std III-V,46.6,
+2022,Uttar Pradesh,Saharanpur,Can Read Std II Level Text,Std III-V,41.8,
+2024,Uttar Pradesh,Saharanpur,Can Read Std II Level Text,Std III-V,48.2,
+2018,Uttar Pradesh,Saharanpur,Can Read Std II Level Text,Std VI-VIII,76.8,
+2022,Uttar Pradesh,Saharanpur,Can Read Std II Level Text,Std VI-VIII,71.0,
+2024,Uttar Pradesh,Saharanpur,Can Read Std II Level Text,Std VI-VIII,77.7,
+2018,Uttar Pradesh,Saharanpur,Enrolled in Govt School,All (6-14 yrs),40.5,
+2022,Uttar Pradesh,Saharanpur,Enrolled in Govt School,All (6-14 yrs),46.4,
+2024,Uttar Pradesh,Saharanpur,Enrolled in Govt School,All (6-14 yrs),46.4,
+2018,Uttar Pradesh,Saharanpur,Not Enrolled in School,All (6-14 yrs),4.4,
+2022,Uttar Pradesh,Saharanpur,Not Enrolled in School,All (6-14 yrs),2.7,
+2024,Uttar Pradesh,Saharanpur,Not Enrolled in School,All (6-14 yrs),1.5,
+2018,Uttar Pradesh,Uttar Pradesh (State Total),Can Do At Least Subtraction,Std III-V,38.6,
+2022,Uttar Pradesh,Uttar Pradesh (State Total),Can Do At Least Subtraction,Std III-V,40.0,
+2024,Uttar Pradesh,Uttar Pradesh (State Total),Can Do At Least Subtraction,Std III-V,52.7,
+2018,Uttar Pradesh,Uttar Pradesh (State Total),Can Do Division,Std VI-VIII,39.3,
+2022,Uttar Pradesh,Uttar Pradesh (State Total),Can Do Division,Std VI-VIII,43.5,
+2024,Uttar Pradesh,Uttar Pradesh (State Total),Can Do Division,Std VI-VIII,49.4,
+2018,Uttar Pradesh,Uttar Pradesh (State Total),Can Read Std II Level Text,Std III-V,40.6,
+2022,Uttar Pradesh,Uttar Pradesh (State Total),Can Read Std II Level Text,Std III-V,34.9,
+2024,Uttar Pradesh,Uttar Pradesh (State Total),Can Read Std II Level Text,Std III-V,46.5,
+2018,Uttar Pradesh,Uttar Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,67.1,
+2022,Uttar Pradesh,Uttar Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,63.4,
+2024,Uttar Pradesh,Uttar Pradesh (State Total),Can Read Std II Level Text,Std VI-VIII,68.8,
+2018,Uttar Pradesh,Uttar Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),44.3,
+2022,Uttar Pradesh,Uttar Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),59.6,
+2024,Uttar Pradesh,Uttar Pradesh (State Total),Enrolled in Govt School,All (6-14 yrs),49.1,
+2018,Uttar Pradesh,Uttar Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),4.8,
+2022,Uttar Pradesh,Uttar Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),2.9,
+2024,Uttar Pradesh,Uttar Pradesh (State Total),Not Enrolled in School,All (6-14 yrs),3.9,
+2018,Uttar Pradesh,Varanasi,Can Do At Least Subtraction,Std III-V,44.7,
+2022,Uttar Pradesh,Varanasi,Can Do At Least Subtraction,Std III-V,50.2,
+2024,Uttar Pradesh,Varanasi,Can Do At Least Subtraction,Std III-V,65.3,
+2018,Uttar Pradesh,Varanasi,Can Do Division,Std VI-VIII,44.2,
+2022,Uttar Pradesh,Varanasi,Can Do Division,Std VI-VIII,50.3,
+2024,Uttar Pradesh,Varanasi,Can Do Division,Std VI-VIII,62.1,
+2018,Uttar Pradesh,Varanasi,Can Read Std II Level Text,Std III-V,45.4,
+2022,Uttar Pradesh,Varanasi,Can Read Std II Level Text,Std III-V,45.1,
+2024,Uttar Pradesh,Varanasi,Can Read Std II Level Text,Std III-V,55.3,
+2018,Uttar Pradesh,Varanasi,Can Read Std II Level Text,Std VI-VIII,70.1,
+2022,Uttar Pradesh,Varanasi,Can Read Std II Level Text,Std VI-VIII,70.0,
+2024,Uttar Pradesh,Varanasi,Can Read Std II Level Text,Std VI-VIII,78.2,
+2018,Uttar Pradesh,Varanasi,Enrolled in Govt School,All (6-14 yrs),45.5,
+2022,Uttar Pradesh,Varanasi,Enrolled in Govt School,All (6-14 yrs),62.6,
+2024,Uttar Pradesh,Varanasi,Enrolled in Govt School,All (6-14 yrs),52.6,
+2018,Uttar Pradesh,Varanasi,Not Enrolled in School,All (6-14 yrs),2.1,
+2022,Uttar Pradesh,Varanasi,Not Enrolled in School,All (6-14 yrs),1.9,
+2024,Uttar Pradesh,Varanasi,Not Enrolled in School,All (6-14 yrs),1.2,
+2018,Uttarakhand,Garhwal,Can Do At Least Subtraction,Std III-V,44.6,
+2022,Uttarakhand,Garhwal,Can Do At Least Subtraction,Std III-V,39.0,
+2024,Uttarakhand,Garhwal,Can Do At Least Subtraction,Std III-V,45.5,
+2018,Uttarakhand,Garhwal,Can Do Division,Std VI-VIII,43.5,
+2022,Uttarakhand,Garhwal,Can Do Division,Std VI-VIII,36.8,
+2024,Uttarakhand,Garhwal,Can Do Division,Std VI-VIII,47.9,
+2018,Uttarakhand,Garhwal,Can Read Std II Level Text,Std III-V,50.0,
+2022,Uttarakhand,Garhwal,Can Read Std II Level Text,Std III-V,42.1,
+2024,Uttarakhand,Garhwal,Can Read Std II Level Text,Std III-V,51.5,
+2018,Uttarakhand,Garhwal,Can Read Std II Level Text,Std VI-VIII,79.0,
+2022,Uttarakhand,Garhwal,Can Read Std II Level Text,Std VI-VIII,72.4,
+2024,Uttarakhand,Garhwal,Can Read Std II Level Text,Std VI-VIII,73.5,
+2018,Uttarakhand,Garhwal,Enrolled in Govt School,All (6-14 yrs),55.5,
+2022,Uttarakhand,Garhwal,Enrolled in Govt School,All (6-14 yrs),60.5,
+2024,Uttarakhand,Garhwal,Enrolled in Govt School,All (6-14 yrs),66.3,
+2018,Uttarakhand,Garhwal,Not Enrolled in School,All (6-14 yrs),1.8,
+2022,Uttarakhand,Garhwal,Not Enrolled in School,All (6-14 yrs),1.3,
+2024,Uttarakhand,Garhwal,Not Enrolled in School,All (6-14 yrs),0.8,
+2018,Uttarakhand,Kumaon,Can Do At Least Subtraction,Std III-V,46.6,
+2022,Uttarakhand,Kumaon,Can Do At Least Subtraction,Std III-V,34.3,
+2024,Uttarakhand,Kumaon,Can Do At Least Subtraction,Std III-V,50.4,
+2018,Uttarakhand,Kumaon,Can Do Division,Std VI-VIII,42.3,
+2022,Uttarakhand,Kumaon,Can Do Division,Std VI-VIII,38.3,
+2024,Uttarakhand,Kumaon,Can Do Division,Std VI-VIII,47.0,
+2018,Uttarakhand,Kumaon,Can Read Std II Level Text,Std III-V,51.7,
+2022,Uttarakhand,Kumaon,Can Read Std II Level Text,Std III-V,43.3,
+2024,Uttarakhand,Kumaon,Can Read Std II Level Text,Std III-V,53.7,
+2018,Uttarakhand,Kumaon,Can Read Std II Level Text,Std VI-VIII,78.3,
+2022,Uttarakhand,Kumaon,Can Read Std II Level Text,Std VI-VIII,74.4,
+2024,Uttarakhand,Kumaon,Can Read Std II Level Text,Std VI-VIII,78.1,
+2018,Uttarakhand,Kumaon,Enrolled in Govt School,All (6-14 yrs),54.5,
+2022,Uttarakhand,Kumaon,Enrolled in Govt School,All (6-14 yrs),63.1,
+2024,Uttarakhand,Kumaon,Enrolled in Govt School,All (6-14 yrs),59.2,
+2018,Uttarakhand,Kumaon,Not Enrolled in School,All (6-14 yrs),1.0,
+2022,Uttarakhand,Kumaon,Not Enrolled in School,All (6-14 yrs),0.9,
+2024,Uttarakhand,Kumaon,Not Enrolled in School,All (6-14 yrs),0.7,
+2018,Uttarakhand,Uttarakhand (State Total),Can Do At Least Subtraction,Std III-V,45.4,
+2022,Uttarakhand,Uttarakhand (State Total),Can Do At Least Subtraction,Std III-V,37.4,
+2024,Uttarakhand,Uttarakhand (State Total),Can Do At Least Subtraction,Std III-V,47.8,
+2018,Uttarakhand,Uttarakhand (State Total),Can Do Division,Std VI-VIII,43.0,
+2022,Uttarakhand,Uttarakhand (State Total),Can Do Division,Std VI-VIII,37.3,
+2024,Uttarakhand,Uttarakhand (State Total),Can Do Division,Std VI-VIII,47.5,
+2018,Uttarakhand,Uttarakhand (State Total),Can Read Std II Level Text,Std III-V,50.7,
+2022,Uttarakhand,Uttarakhand (State Total),Can Read Std II Level Text,Std III-V,42.5,
+2024,Uttarakhand,Uttarakhand (State Total),Can Read Std II Level Text,Std III-V,52.5,
+2018,Uttarakhand,Uttarakhand (State Total),Can Read Std II Level Text,Std VI-VIII,78.7,
+2022,Uttarakhand,Uttarakhand (State Total),Can Read Std II Level Text,Std VI-VIII,73.2,
+2024,Uttarakhand,Uttarakhand (State Total),Can Read Std II Level Text,Std VI-VIII,75.6,
+2018,Uttarakhand,Uttarakhand (State Total),Enrolled in Govt School,All (6-14 yrs),55.1,
+2022,Uttarakhand,Uttarakhand (State Total),Enrolled in Govt School,All (6-14 yrs),61.5,
+2024,Uttarakhand,Uttarakhand (State Total),Enrolled in Govt School,All (6-14 yrs),62.8,
+2018,Uttarakhand,Uttarakhand (State Total),Not Enrolled in School,All (6-14 yrs),1.4,
+2022,Uttarakhand,Uttarakhand (State Total),Not Enrolled in School,All (6-14 yrs),1.1,
+2024,Uttarakhand,Uttarakhand (State Total),Not Enrolled in School,All (6-14 yrs),0.8,
+2018,West Bengal,Burdwan,Can Do At Least Subtraction,Std III-V,42.7,
+2022,West Bengal,Burdwan,Can Do At Least Subtraction,Std III-V,40.0,
+2024,West Bengal,Burdwan,Can Do At Least Subtraction,Std III-V,42.9,
+2018,West Bengal,Burdwan,Can Do Division,Std VI-VIII,38.0,
+2022,West Bengal,Burdwan,Can Do Division,Std VI-VIII,30.5,
+2024,West Bengal,Burdwan,Can Do Division,Std VI-VIII,32.9,
+2018,West Bengal,Burdwan,Can Read Std II Level Text,Std III-V,49.0,
+2022,West Bengal,Burdwan,Can Read Std II Level Text,Std III-V,41.8,
+2024,West Bengal,Burdwan,Can Read Std II Level Text,Std III-V,45.2,
+2018,West Bengal,Burdwan,Can Read Std II Level Text,Std VI-VIII,66.1,
+2022,West Bengal,Burdwan,Can Read Std II Level Text,Std VI-VIII,64.6,
+2024,West Bengal,Burdwan,Can Read Std II Level Text,Std VI-VIII,64.8,
+2018,West Bengal,Burdwan,Enrolled in Govt School,All (6-14 yrs),89.5,
+2022,West Bengal,Burdwan,Enrolled in Govt School,All (6-14 yrs),95.2,
+2024,West Bengal,Burdwan,Enrolled in Govt School,All (6-14 yrs),91.5,
+2018,West Bengal,Burdwan,Not Enrolled in School,All (6-14 yrs),1.7,
+2022,West Bengal,Burdwan,Not Enrolled in School,All (6-14 yrs),0.5,
+2024,West Bengal,Burdwan,Not Enrolled in School,All (6-14 yrs),0.6,
+2018,West Bengal,Jalpaiguri,Can Do At Least Subtraction,Std III-V,38.3,
+2022,West Bengal,Jalpaiguri,Can Do At Least Subtraction,Std III-V,31.0,
+2024,West Bengal,Jalpaiguri,Can Do At Least Subtraction,Std III-V,47.4,
+2018,West Bengal,Jalpaiguri,Can Do Division,Std VI-VIII,22.2,
+2022,West Bengal,Jalpaiguri,Can Do Division,Std VI-VIII,20.7,
+2024,West Bengal,Jalpaiguri,Can Do Division,Std VI-VIII,30.5,
+2018,West Bengal,Jalpaiguri,Can Read Std II Level Text,Std III-V,37.7,
+2022,West Bengal,Jalpaiguri,Can Read Std II Level Text,Std III-V,28.9,
+2024,West Bengal,Jalpaiguri,Can Read Std II Level Text,Std III-V,41.8,
+2018,West Bengal,Jalpaiguri,Can Read Std II Level Text,Std VI-VIII,52.8,
+2022,West Bengal,Jalpaiguri,Can Read Std II Level Text,Std VI-VIII,54.6,
+2024,West Bengal,Jalpaiguri,Can Read Std II Level Text,Std VI-VIII,60.5,
+2018,West Bengal,Jalpaiguri,Enrolled in Govt School,All (6-14 yrs),85.7,
+2022,West Bengal,Jalpaiguri,Enrolled in Govt School,All (6-14 yrs),86.6,
+2024,West Bengal,Jalpaiguri,Enrolled in Govt School,All (6-14 yrs),83.3,
+2018,West Bengal,Jalpaiguri,Not Enrolled in School,All (6-14 yrs),1.8,
+2022,West Bengal,Jalpaiguri,Not Enrolled in School,All (6-14 yrs),0.7,
+2024,West Bengal,Jalpaiguri,Not Enrolled in School,All (6-14 yrs),0.9,
+2018,West Bengal,Maldah,Can Do At Least Subtraction,Std III-V,31.3,
+2022,West Bengal,Maldah,Can Do At Least Subtraction,Std III-V,34.7,
+2024,West Bengal,Maldah,Can Do At Least Subtraction,Std III-V,39.8,
+2018,West Bengal,Maldah,Can Do Division,Std VI-VIII,21.2,
+2022,West Bengal,Maldah,Can Do Division,Std VI-VIII,24.5,
+2024,West Bengal,Maldah,Can Do Division,Std VI-VIII,26.1,
+2018,West Bengal,Maldah,Can Read Std II Level Text,Std III-V,33.1,
+2022,West Bengal,Maldah,Can Read Std II Level Text,Std III-V,34.8,
+2024,West Bengal,Maldah,Can Read Std II Level Text,Std III-V,36.4,
+2018,West Bengal,Maldah,Can Read Std II Level Text,Std VI-VIII,45.6,
+2022,West Bengal,Maldah,Can Read Std II Level Text,Std VI-VIII,52.8,
+2024,West Bengal,Maldah,Can Read Std II Level Text,Std VI-VIII,60.0,
+2018,West Bengal,Maldah,Enrolled in Govt School,All (6-14 yrs),81.9,
+2022,West Bengal,Maldah,Enrolled in Govt School,All (6-14 yrs),86.8,
+2024,West Bengal,Maldah,Enrolled in Govt School,All (6-14 yrs),86.5,
+2018,West Bengal,Maldah,Not Enrolled in School,All (6-14 yrs),3.9,
+2022,West Bengal,Maldah,Not Enrolled in School,All (6-14 yrs),1.9,
+2024,West Bengal,Maldah,Not Enrolled in School,All (6-14 yrs),2.1,
+2018,West Bengal,Medinipur,Can Do At Least Subtraction,Std III-V,52.0,
+2022,West Bengal,Medinipur,Can Do At Least Subtraction,Std III-V,45.2,
+2024,West Bengal,Medinipur,Can Do At Least Subtraction,Std III-V,57.3,
+2018,West Bengal,Medinipur,Can Do Division,Std VI-VIII,37.8,
+2022,West Bengal,Medinipur,Can Do Division,Std VI-VIII,33.8,
+2024,West Bengal,Medinipur,Can Do Division,Std VI-VIII,39.0,
+2018,West Bengal,Medinipur,Can Read Std II Level Text,Std III-V,49.6,
+2022,West Bengal,Medinipur,Can Read Std II Level Text,Std III-V,47.4,
+2024,West Bengal,Medinipur,Can Read Std II Level Text,Std III-V,53.5,
+2018,West Bengal,Medinipur,Can Read Std II Level Text,Std VI-VIII,62.6,
+2022,West Bengal,Medinipur,Can Read Std II Level Text,Std VI-VIII,62.8,
+2024,West Bengal,Medinipur,Can Read Std II Level Text,Std VI-VIII,67.9,
+2018,West Bengal,Medinipur,Enrolled in Govt School,All (6-14 yrs),91.4,
+2022,West Bengal,Medinipur,Enrolled in Govt School,All (6-14 yrs),95.9,
+2024,West Bengal,Medinipur,Enrolled in Govt School,All (6-14 yrs),92.1,
+2018,West Bengal,Medinipur,Not Enrolled in School,All (6-14 yrs),1.3,
+2022,West Bengal,Medinipur,Not Enrolled in School,All (6-14 yrs),0.3,
+2024,West Bengal,Medinipur,Not Enrolled in School,All (6-14 yrs),0.3,
+2018,West Bengal,Presidency,Can Do At Least Subtraction,Std III-V,46.3,
+2022,West Bengal,Presidency,Can Do At Least Subtraction,Std III-V,46.5,
+2024,West Bengal,Presidency,Can Do At Least Subtraction,Std III-V,47.9,
+2018,West Bengal,Presidency,Can Do Division,Std VI-VIII,28.8,
+2022,West Bengal,Presidency,Can Do Division,Std VI-VIII,36.6,
+2024,West Bengal,Presidency,Can Do Division,Std VI-VIII,36.8,
+2018,West Bengal,Presidency,Can Read Std II Level Text,Std III-V,45.9,
+2022,West Bengal,Presidency,Can Read Std II Level Text,Std III-V,44.1,
+2024,West Bengal,Presidency,Can Read Std II Level Text,Std III-V,51.0,
+2018,West Bengal,Presidency,Can Read Std II Level Text,Std VI-VIII,64.0,
+2022,West Bengal,Presidency,Can Read Std II Level Text,Std VI-VIII,73.8,
+2024,West Bengal,Presidency,Can Read Std II Level Text,Std VI-VIII,71.8,
+2018,West Bengal,Presidency,Enrolled in Govt School,All (6-14 yrs),90.4,
+2022,West Bengal,Presidency,Enrolled in Govt School,All (6-14 yrs),93.4,
+2024,West Bengal,Presidency,Enrolled in Govt School,All (6-14 yrs),91.5,
+2018,West Bengal,Presidency,Not Enrolled in School,All (6-14 yrs),1.3,
+2022,West Bengal,Presidency,Not Enrolled in School,All (6-14 yrs),0.8,
+2024,West Bengal,Presidency,Not Enrolled in School,All (6-14 yrs),0.8,
+2018,West Bengal,West Bengal (State Total),Can Do At Least Subtraction,Std III-V,42.5,
+2022,West Bengal,West Bengal (State Total),Can Do At Least Subtraction,Std III-V,41.3,
+2024,West Bengal,West Bengal (State Total),Can Do At Least Subtraction,Std III-V,51.9,
+2018,West Bengal,West Bengal (State Total),Can Do Division,Std VI-VIII,34.9,
+2022,West Bengal,West Bengal (State Total),Can Do Division,Std VI-VIII,34.0,
+2024,West Bengal,West Bengal (State Total),Can Do Division,Std VI-VIII,40.1,
+2018,West Bengal,West Bengal (State Total),Can Read Std II Level Text,Std III-V,43.2,
+2022,West Bengal,West Bengal (State Total),Can Read Std II Level Text,Std III-V,42.4,
+2024,West Bengal,West Bengal (State Total),Can Read Std II Level Text,Std III-V,47.9,
+2018,West Bengal,West Bengal (State Total),Can Read Std II Level Text,Std VI-VIII,60.7,
+2022,West Bengal,West Bengal (State Total),Can Read Std II Level Text,Std VI-VIII,63.7,
+2024,West Bengal,West Bengal (State Total),Can Read Std II Level Text,Std VI-VIII,67.6,
+2018,West Bengal,West Bengal (State Total),Enrolled in Govt School,All (6-14 yrs),86.4,
+2022,West Bengal,West Bengal (State Total),Enrolled in Govt School,All (6-14 yrs),89.7,
+2024,West Bengal,West Bengal (State Total),Enrolled in Govt School,All (6-14 yrs),87.8,
+2018,West Bengal,West Bengal (State Total),Not Enrolled in School,All (6-14 yrs),2.4,
+2022,West Bengal,West Bengal (State Total),Not Enrolled in School,All (6-14 yrs),1.3,
+2024,West Bengal,West Bengal (State Total),Not Enrolled in School,All (6-14 yrs),1.5,

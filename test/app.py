@@ -10,7 +10,8 @@ import streamlit as st
 
 
 APP_TITLE = "ASER Lens"
-DEFAULT_DATA_PATH = Path(__file__).parent / "data" / "aser_sample.csv"
+DEFAULT_DATA_PATH = Path(__file__).parent / "data" / "DATASET.xlsx - District_data (1).csv"
+
 
 
 st.set_page_config(page_title=APP_TITLE, page_icon="📚", layout="wide")
